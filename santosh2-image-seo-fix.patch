@@ -1,0 +1,178 @@
+diff --git a/app/blog/page.tsx b/app/blog/page.tsx
+index aae7ce1..00ab612 100644
+--- a/app/blog/page.tsx
++++ b/app/blog/page.tsx
+@@ -69,6 +69,7 @@ export default function Blog() {
+               <a href={`/blog/${p.slug}`} className={`block ${isDexBotx ? "aspect-[1885/1078]" : "aspect-[4/3]"} overflow-hidden rounded-lg`} aria-label={`Read ${p.title}`}>
+                 <Image
+                   src={p.image}
++                  overrideSrc={p.image}
+                   alt={p.imageAlt}
+                   width={isDexBotx ? 1885 : 600}
+                   height={isDexBotx ? 1078 : 450}
+diff --git a/app/me/page.tsx b/app/me/page.tsx
+index 2fe30c3..e4e94b7 100644
+--- a/app/me/page.tsx
++++ b/app/me/page.tsx
+@@ -84,6 +84,7 @@ export default function MePage() {
+       <section className="grid items-center gap-8 sm:grid-cols-[minmax(190px,300px)_1fr]">
+         <Image
+           src="/img/santosh-poudel-web-developer-nepal.jpg"
++          overrideSrc="/img/santosh-poudel-web-developer-nepal.jpg"
+           alt="Santosh Poudel, computer engineer, AI developer and web developer from Nepal"
+           title="Santosh Poudel, computer engineer, AI developer and web developer from Nepal"
+           width={600}
+@@ -134,6 +135,7 @@ export default function MePage() {
+                 <figure className="mx-auto w-full max-w-lg  p-3">
+                   <Image
+                     src={project.image}
++              overrideSrc={project.image}
+                     alt={project.alt}
+                     title={project.title}
+                     width={isDexBotx ? 1885 : 900}
+@@ -189,6 +191,7 @@ export default function MePage() {
+             <figure key={`${image.src}-${image.cap}`} className="mx-auto w-full overflow-hidden rounded-lg border border-line bg-white/2 sm:max-w-xs">
+               <Image
+                 src={image.src}
++                  overrideSrc={image.src}
+                 alt={image.alt}
+                 title={image.cap}
+                 width={600}
+@@ -219,6 +222,7 @@ export default function MePage() {
+                 <Link href={`/blog/${post.slug}`} className={`block ${isDexBotx ? "aspect-[1885/1078]" : "aspect-[4/3]"} overflow-hidden rounded-lg`} aria-label={`Read ${post.title}`}>
+                   <Image
+                     src={post.image}
++                  overrideSrc={post.image}
+                     alt={post.imageAlt}
+                     title={post.title}
+                     width={isDexBotx ? 1885 : 600}
+diff --git a/app/projects/[slug]/page.tsx b/app/projects/[slug]/page.tsx
+index bb69fcb..afce960 100644
+--- a/app/projects/[slug]/page.tsx
++++ b/app/projects/[slug]/page.tsx
+@@ -87,6 +87,7 @@ export default async function ProjectDetailPage({ params }: Params) {
+           <div className={`relative mx-auto w-full overflow-hidden rounded-lg border border-line bg-white/2 ${isVerifiAI ? "aspect-[3/4] max-w-md md:max-w-xs" : "aspect-[1885/1078] md:max-w-lg"}`}>
+             <Image
+               src={project.image}
++              overrideSrc={project.image}
+               alt={project.alt}
+               fill
+               sizes={isVerifiAI ? "(max-width: 767px) 90vw, 320px" : "(max-width: 767px) 90vw, 512px"}
+diff --git a/components/Gallery.tsx b/components/Gallery.tsx
+index 2257070..0af3440 100644
+--- a/components/Gallery.tsx
++++ b/components/Gallery.tsx
+@@ -38,11 +38,11 @@ export default function Gallery() {
+             if (im) im.style.objectPosition = "";
+           }}
+         >
+-          <Image src={g.src} alt={g.alt} title={g.cap} width={600} height={750}
++          <Image src={g.src} overrideSrc={g.src} alt={g.alt} title={g.alt} width={600} height={750}
+             sizes="(max-width: 541px) calc(100vw - 36px), (max-width: 821px) calc((100vw - 54px) / 2), (max-width: 1400px) 30vw, 423px"
+-            loading="lazy"
++            loading="eager"
+             className="size-full scale-[1.04] object-cover transition-[filter,transform] duration-[800ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-[1.12]" />
+-          <figcaption className="sr-only">{g.cap}</figcaption>
++          <figcaption className="sr-only">{g.alt}</figcaption>
+         </figure>
+       ))}
+     </div>
+diff --git a/components/Hero.tsx b/components/Hero.tsx
+index 6bb62a7..ba3c7dc 100644
+--- a/components/Hero.tsx
++++ b/components/Hero.tsx
+@@ -51,6 +51,7 @@ export default function Hero() {
+         ) : (
+           <Image
+             src="/img/santosh-poudel-web-developer-nepal.jpg"
++            overrideSrc="/img/santosh-poudel-web-developer-nepal.jpg"
+             alt="Santosh Poudel, computer engineer and web developer from Nepal"
+             title="Santosh Poudel, computer engineer and web developer from Nepal"
+             width={600}
+diff --git a/components/SessionRecommendations.tsx b/components/SessionRecommendations.tsx
+index fd24738..990b9f0 100644
+--- a/components/SessionRecommendations.tsx
++++ b/components/SessionRecommendations.tsx
+@@ -61,6 +61,7 @@ export default function SessionRecommendations({ posts }: { posts: BlogPost[] })
+               <a href={`/blog/${post.slug}`} className="block no-underline">
+                 <Image
+                   src={post.image}
++                overrideSrc={post.image}
+                   alt={post.imageAlt}
+                   width={isDexBotx ? 1885 : 600}
+                   height={isDexBotx ? 1078 : 360}
+diff --git a/lib/data.ts b/lib/data.ts
+index 94a2e64..35b01ea 100644
+--- a/lib/data.ts
++++ b/lib/data.ts
+@@ -1149,11 +1149,53 @@ export const personLd = {
+   identifier: "santoshpoudelx",
+   url: SITE,
+   mainEntityOfPage: { "@id": `${SITE}/#profile` },
+-  image: {
+-    "@type": "ImageObject",
+-    url: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+-    caption: "Santosh Poudel, full-stack web developer and AI developer from Nepal",
+-  },
++  image: [
++    {
++      "@type": "ImageObject",
++      url: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
++      contentUrl: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
++      name: "Santosh Poudel — Full-Stack & AI Developer from Nepal",
++      caption: "Santosh Poudel, full-stack web developer and AI developer from Nepal",
++      creditText: "Santosh Poudel",
++      creator: { "@id": `${SITE}/#person` },
++    },
++    {
++      "@type": "ImageObject",
++      url: `${SITE}/img/santosh-poudel-portrait.jpg`,
++      contentUrl: `${SITE}/img/santosh-poudel-portrait.jpg`,
++      name: "Portrait of Santosh Poudel",
++      caption: "Portrait of Santosh Poudel, computer engineer and developer from Nepal",
++      creditText: "Santosh Poudel",
++      creator: { "@id": `${SITE}/#person` },
++    },
++    {
++      "@type": "ImageObject",
++      url: `${SITE}/img/santosh-poudel-natural-light.jpg`,
++      contentUrl: `${SITE}/img/santosh-poudel-natural-light.jpg`,
++      name: "Santosh Poudel in natural light",
++      caption: "Santosh Poudel photographed in natural light in Nepal",
++      creditText: "Santosh Poudel",
++      creator: { "@id": `${SITE}/#person` },
++    },
++    {
++      "@type": "ImageObject",
++      url: `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
++      contentUrl: `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
++      name: "Santosh Poudel — VerifiAI Founder",
++      caption: "Santosh Poudel outdoors, AI developer and VerifiAI founder",
++      creditText: "Santosh Poudel",
++      creator: { "@id": `${SITE}/#person` },
++    },
++    {
++      "@type": "ImageObject",
++      url: `${SITE}/img/santosh-poudel-developer.jpg`,
++      contentUrl: `${SITE}/img/santosh-poudel-developer.jpg`,
++      name: "Santosh Poudel — Computer Engineering Developer",
++      caption: "Santosh Poudel, computer engineering developer from Nepal",
++      creditText: "Santosh Poudel",
++      creator: { "@id": `${SITE}/#person` },
++    },
++  ],
+   alternateName: [
+     "Santosh",
+     "santoshpoudel",
+diff --git a/next.config.mjs b/next.config.mjs
+index 6fbeecf..e7e7735 100644
+--- a/next.config.mjs
++++ b/next.config.mjs
+@@ -5,6 +5,7 @@ const nextConfig = {
+   poweredByHeader: false,
+   images: {
+     formats: ["image/avif", "image/webp"],
++    contentDispositionType: "inline",
+   },
+   async redirects() {
+     return [

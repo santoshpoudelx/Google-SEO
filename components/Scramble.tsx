@@ -10,13 +10,18 @@ type Props = {
   className?: string;
 } & Record<string, unknown>;
 
-/** Text scramble effect, triggered on scroll into view or on hover */
+/**
+ * Text scramble effect, triggered on scroll into view or on hover.
+ * Keeps clean semantic text in an sr-only node so search engines (Googlebot)
+ * and screen readers never index garbled intermediate scramble characters.
+ */
 export default function Scramble({ children, on = "view", as: Tag = "span", className, ...rest }: Props) {
-  const ref = useRef<HTMLElement>(null);
+  const containerRef = useRef<HTMLElement>(null);
+  const visualRef = useRef<HTMLSpanElement>(null);
   const timer = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
 
   const run = useCallback(() => {
-    const el = ref.current;
+    const el = visualRef.current;
     if (!el || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
     clearInterval(timer.current);
     let i = 0;
@@ -28,7 +33,7 @@ export default function Scramble({ children, on = "view", as: Tag = "span", clas
   }, [children]);
 
   useEffect(() => {
-    const el = ref.current;
+    const el = containerRef.current;
     if (on !== "view" || !el) return;
     const io = new IntersectionObserver((es) => {
       if (es[0].isIntersecting) { run(); io.disconnect(); }
@@ -40,8 +45,9 @@ export default function Scramble({ children, on = "view", as: Tag = "span", clas
   useEffect(() => () => clearInterval(timer.current), []);
 
   return (
-    <Tag ref={ref} className={className} onPointerEnter={on === "hover" ? run : undefined} {...rest}>
-      {children}
+    <Tag ref={containerRef} className={className} onPointerEnter={on === "hover" ? run : undefined} {...rest}>
+      <span className="sr-only">{children}</span>
+      <span ref={visualRef} aria-hidden="true">{children}</span>
     </Tag>
   );
 }

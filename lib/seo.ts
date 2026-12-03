@@ -2,6 +2,17 @@ export function serializeJsonLd(value: unknown): string {
   return JSON.stringify(value).replace(/</g, "\\u003c");
 }
 
+export function buildGraphJsonLd(nodes: Array<Record<string, unknown>>): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@graph": nodes.map((node) => {
+      const rest = { ...node };
+      delete rest["@context"];
+      return rest;
+    }),
+  };
+}
+
 export function fitMetaDescription(value: string, maxLength = 159): string {
   if (value.length <= maxLength) return value;
 

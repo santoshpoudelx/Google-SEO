@@ -67,7 +67,8 @@ Article: https://santosh2.com.np/blog/how-verifiai-approaches-ai-content-detecti
 
 YouTube: https://www.youtube.com/@dexgamex1
 Facebook: https://www.facebook.com/santoshpoudelx
-Web3: https://santoshpoudel.brave — Web3 crypto and project site.
+Web3 domain: https://santoshpoudel.brave
+Web3 (IPFS gateway): https://bafybeifwzeorbku5pumh7fzjebfkvp4vt3dsjra6jsniu2ede6sh5nwryu.ipfs.inbrowser.link/ — browser-accessible link for the Web3 domain.
 LinkedIn handle: santoshpoudelx; profile URL TODO — provide the verified URL.
 WhatsApp username: santoshpoudelx; public contact URL not provided.
 

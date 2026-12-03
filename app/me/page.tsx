@@ -179,7 +179,7 @@ export default function MePage() {
           <li><a className={LINK} href={LINKS.github} target="_blank" rel="me noopener noreferrer">GitHub</a></li>
           <li><a className={LINK} href={LINKS.youtube} target="_blank" rel="me noopener noreferrer">YouTube</a></li>
           <li><a className={LINK} href={LINKS.facebook} target="_blank" rel="me noopener noreferrer">Facebook</a></li>
-          <li><a className={LINK} href={LINKS.brave} target="_blank" rel="me noopener noreferrer">Web3</a></li>
+          <li><a className={LINK} href={LINKS.braveGateway} target="_blank" rel="me noopener noreferrer">Web3</a></li>
           <li><a className={LINK} href={LINKS.verifiai} target="_blank" rel="me noopener noreferrer">VerifiAI</a></li>
           <li><a className={LINK} href={LINKS.dexbotx} target="_blank" rel="noopener noreferrer">DexBotX</a></li>
           <li><a className={LINK} href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>

@@ -7,6 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: ["/dashboard", "/offline", "/api/"],
         other: { "Content-Signal": "ai-train=yes, search=yes, ai-input=yes" },
       },
       {
@@ -23,9 +24,11 @@ export default function robots(): MetadataRoute.Robots {
           "Googlebot-Image",
         ],
         allow: "/",
+        disallow: ["/dashboard", "/offline", "/api/"],
         other: { "Content-Signal": "ai-train=yes, search=yes, ai-input=yes" },
       },
     ],
+    host: SITE,
     sitemap: `${SITE}/sitemap.xml`,
   };
 }

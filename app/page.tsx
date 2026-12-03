@@ -5,13 +5,22 @@ import Gallery from "@/components/Gallery";
 import ProjectRow from "@/components/ProjectRow";
 import Reveal from "@/components/Reveal";
 import Scramble from "@/components/Scramble";
-import { BIG, LAB, SITE, LINKS, S, CONTACT_EMAIL, LINK, faq, posts, projects, social, websiteLd, personLd, verifiaiOrganizationLd, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
-import { serializeJsonLd } from "@/lib/seo";
+import { BIG, LAB, SITE, LINKS, S, CONTACT_EMAIL, LINK, SEO_KEYWORDS, faq, posts, projects, social, websiteLd, personLd, verifiaiOrganizationLd, verifiaiAppLd, dexbotxAppLd, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
+import { buildGraphJsonLd, serializeJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: { absolute: "Santosh Poudel | Full Stack & AI Developer from Nepal" },
   description: "Santosh Poudel, full-stack & AI developer from Nepal, builds SaaS products and DexBotX (a Discord bot), learns blockchain and shares work on GitHub and YouTube.",
-  alternates: { canonical: SITE },
+  keywords: SEO_KEYWORDS,
+  alternates: {
+    canonical: SITE,
+    languages: {
+      en: SITE,
+      "en-NP": SITE,
+      "x-default": SITE,
+    },
+    types: { "application/rss+xml": `${SITE}/rss.xml` },
+  },
   openGraph: {
     type: "profile",
     siteName: "Santosh Poudel",
@@ -45,15 +54,34 @@ export default function Home() {
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": `${SITE}/#faq`,
     mainEntity: faq.map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.href ? `${item.a} ${item.linkText}` : item.a },
     })),
   };
+  const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${SITE}/#breadcrumb`,
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Santosh Poudel", item: SITE },
+    ],
+  };
+  const homeGraphLd = buildGraphJsonLd([
+    websiteLd,
+    personLd,
+    verifiaiOrganizationLd,
+    verifiaiAppLd,
+    dexbotxAppLd,
+    profileLd,
+    breadcrumbLd,
+    faqLd,
+  ]);
   return (
     <main id="top">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd([websiteLd, personLd, verifiaiOrganizationLd, profileLd, faqLd]) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(homeGraphLd) }} />
       <Hero />
 
       <section id="about" className={S}>

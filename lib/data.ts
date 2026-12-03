@@ -1,5 +1,5 @@
 export const SITE = "https://santosh2.com.np";
-export const SEO_CONTENT_LAST_MODIFIED = "2026-11-19";
+export const SEO_CONTENT_LAST_MODIFIED = "2026-12-03";
 export const PRIVACY_POLICY_LAST_MODIFIED = {
   date: "2026-11-16",
   label: "November 16, 2026",
@@ -13,10 +13,32 @@ export const LINKS = {
   verifiai: "https://santoshpoudel06.com.np",
   dexbotx: "https://dexbotx.vercel.app",
   github: "https://github.com/santoshpoudelx",
+  githubAlt: "https://github.com/Iamsantoshpoudel",
   facebook: "https://www.facebook.com/santoshpoudelx",
   youtube: "https://www.youtube.com/@dexgamex1",
   brave: "https://santoshpoudel.brave",
+  braveGateway: "https://bafybeifwzeorbku5pumh7fzjebfkvp4vt3dsjra6jsniu2ede6sh5nwryu.ipfs.inbrowser.link/",
 };
+
+export const SEO_KEYWORDS = [
+  "Santosh Poudel",
+  "Santosh Poudel Nepal",
+  "Santosh Poudel developer",
+  "Santosh Poudel Kathmandu",
+  "santoshpoudel",
+  "सन्तोष पौडेल",
+  "Santosh Poudel full stack developer",
+  "Santosh Poudel AI developer",
+  "Santosh Poudel full stack and AI developer Nepal",
+  "Santosh Poudel VerifiAI founder",
+  "Santosh Poudel DexBotX Discord bot",
+  "Santosh Poudel portfolio",
+  "Santosh Poudel computer engineer Nepal",
+  "Santosh Poudel Next.js developer",
+  "Santosh Poudel blockchain developer Nepal",
+  "VerifiAI AI content verification",
+  "DexBotX all in one Discord bot",
+];
 
 export const nav = [
   { href: "/me", label: "Me" },
@@ -1075,7 +1097,7 @@ export const social = [
   { label: "GitHub", href: LINKS.github },
   { label: "Facebook", href: LINKS.facebook },
   { label: "YouTube", href: LINKS.youtube },
-  { label: "Web3", href: LINKS.brave },
+  { label: "Web3", href: LINKS.braveGateway },
 ];
 
 export const BLOG_CONTENT_LAST_MODIFIED = posts
@@ -1102,9 +1124,20 @@ export const websiteLd = {
   "@id": `${SITE}/#website`,
   url: SITE,
   name: "Santosh Poudel",
-  alternateName: ["Santosh Poudel Portfolio", "Santosh", "santosh2.com.np"],
-  inLanguage: "en",
+  alternateName: ["Santosh Poudel Portfolio", "Santosh Poudel Nepal", "santosh2.com.np", "सन्तोष पौडेल"],
+  description: BIO_SHORT,
+  inLanguage: ["en", "ne"],
+  keywords: SEO_KEYWORDS.join(", "),
   publisher: { "@id": `${SITE}/#person` },
+  copyrightHolder: { "@id": `${SITE}/#person` },
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: `${SITE}/blog?q={search_term_string}`,
+    },
+    "query-input": "required name=search_term_string",
+  },
 };
 
 export const personLd = {
@@ -1114,35 +1147,113 @@ export const personLd = {
   name: "Santosh Poudel",
   givenName: "Santosh",
   familyName: "Poudel",
+  identifier: "santoshpoudelx",
   url: SITE,
-  image: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+  mainEntityOfPage: { "@id": `${SITE}/#profile` },
+  image: [
+    {
+      "@type": "ImageObject",
+      url: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+      contentUrl: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+      name: "Santosh Poudel — Full-Stack & AI Developer from Nepal",
+      caption: "Santosh Poudel, full-stack web developer and AI developer from Nepal",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+    },
+    {
+      "@type": "ImageObject",
+      url: `${SITE}/img/santosh-poudel-portrait.jpg`,
+      contentUrl: `${SITE}/img/santosh-poudel-portrait.jpg`,
+      name: "Portrait of Santosh Poudel",
+      caption: "Portrait of Santosh Poudel, computer engineer and developer from Nepal",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+    },
+    {
+      "@type": "ImageObject",
+      url: `${SITE}/img/santosh-poudel-natural-light.jpg`,
+      contentUrl: `${SITE}/img/santosh-poudel-natural-light.jpg`,
+      name: "Santosh Poudel in natural light",
+      caption: "Santosh Poudel photographed in natural light in Nepal",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+    },
+    {
+      "@type": "ImageObject",
+      url: `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
+      contentUrl: `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
+      name: "Santosh Poudel — VerifiAI Founder",
+      caption: "Santosh Poudel outdoors, AI developer and VerifiAI founder",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+    },
+    {
+      "@type": "ImageObject",
+      url: `${SITE}/img/santosh-poudel-developer.jpg`,
+      contentUrl: `${SITE}/img/santosh-poudel-developer.jpg`,
+      name: "Santosh Poudel — Computer Engineering Developer",
+      caption: "Santosh Poudel, computer engineering developer from Nepal",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+    },
+  ],
   alternateName: [
     "Santosh",
     "santoshpoudel",
     "सन्तोष पौडेल",
     "Santosh Paudel",
-    "Santosh Poudle",
-    "Santosh Podul",
-    "Santosh Poudell",
-    "Santosh Pouydal",
-    "Santos Powdel",
-    "Santosh Paudyal",
+    "Santosh Poudel Nepal",
+    "santoshpoudelx",
+    "Iamsantoshpoudel",
   ],
-  jobTitle: "Full-stack Web Developer and AI Developer",
+  jobTitle: "Full-Stack Web Developer & AI Developer",
   description: BIO_LONG,
   nationality: { "@type": "Country", name: "Nepal" },
   homeLocation: { "@type": "Place", name: "Kathmandu, Nepal" },
-  knowsAbout: ["Web development", "Full-stack development", "SaaS development", "Artificial intelligence", "AI tools", "Discord bots", "Blockchain development", "Ethereum", "Sui", "Solana", "Next.js", "React"],
-  address: { "@type": "PostalAddress", addressLocality: "Kathmandu", addressCountry: "NP" },
+  knowsLanguage: ["en", "ne"],
+  knowsAbout: [
+    "Full-stack web development",
+    "Artificial intelligence",
+    "AI content verification",
+    "SaaS development",
+    "Discord bot development",
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Blockchain development",
+    "Ethereum",
+    "Sui",
+    "Solana",
+    "Technical SEO",
+  ],
+  hasOccupation: {
+    "@type": "Occupation",
+    name: "Full-Stack & AI Developer",
+    occupationLocation: { "@type": "Country", name: "Nepal" },
+    skills: "Next.js, React, TypeScript, AI tools, SaaS architecture, Discord bots, Blockchain",
+  },
+  address: { "@type": "PostalAddress", addressLocality: "Kathmandu", addressRegion: "Bagmati", addressCountry: "NP" },
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
     credentialCategory: "Diploma",
-    name: "Computer Engineering diploma",
+    name: "Diploma in Computer Engineering",
   },
-  // TODO: add the educational institution to alumniOf when its name is confirmed.
-  // TODO: add an employer to worksFor when confirmed.
-  // TODO: add other verified profile URLs to sameAs when provided.
-  sameAs: [LINKS.github, LINKS.youtube, LINKS.facebook, LINKS.verifiai, LINKS.brave],
+  owns: [
+    { "@id": `${LINKS.verifiai}/#organization` },
+    { "@id": `${SITE}/#project-verifai` },
+    { "@id": `${SITE}/#project-dexbotx` },
+  ],
+  sameAs: [
+    LINKS.github,
+    LINKS.githubAlt,
+    LINKS.youtube,
+    LINKS.facebook,
+    LINKS.verifiai,
+    LINKS.dexbotx,
+    LINKS.brave,
+    LINKS.braveGateway,
+  ],
 };
 
 export const verifiaiOrganizationLd = {
@@ -1151,7 +1262,38 @@ export const verifiaiOrganizationLd = {
   "@id": `${LINKS.verifiai}/#organization`,
   name: "VerifiAI",
   url: LINKS.verifiai,
+  description: "AI content detection and digital provenance verification platform founded by Santosh Poudel.",
   founder: { "@id": `${SITE}/#person` },
+  sameAs: [`${SITE}/projects/verifai`],
+};
+
+export const verifiaiAppLd = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": `${SITE}/#project-verifai`,
+  name: "VerifiAI",
+  url: LINKS.verifiai,
+  mainEntityOfPage: `${SITE}/projects/verifai`,
+  applicationCategory: "UtilitiesApplication",
+  operatingSystem: "Web",
+  description: "AI content verification web platform founded by Santosh Poudel to help assess whether digital text or media is AI-generated using source and provenance context.",
+  author: { "@id": `${SITE}/#person` },
+  creator: { "@id": `${SITE}/#person` },
+  publisher: { "@id": `${LINKS.verifiai}/#organization` },
+};
+
+export const dexbotxAppLd = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": `${SITE}/#project-dexbotx`,
+  name: "DexBotX Discord Bot",
+  url: LINKS.dexbotx,
+  mainEntityOfPage: `${SITE}/projects/dexbotx`,
+  applicationCategory: "CommunicationApplication",
+  operatingSystem: "Web, Discord",
+  description: "All-in-one open-source Discord bot built by Santosh Poudel with moderation, welcome flows, role automation, AI chat, creator notifications, and a web admin dashboard.",
+  author: { "@id": `${SITE}/#person` },
+  creator: { "@id": `${SITE}/#person` },
 };
 
 // Shared class strings

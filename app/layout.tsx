@@ -6,7 +6,7 @@ import DeferredEffects from "@/components/DeferredEffects";
 import Header from "@/components/Header";
 import ServiceWorker from "@/components/ServiceWorker";
 import PageTransition from "@/components/PageTransition";
-import { SITE, LINKS, social } from "@/lib/data";
+import { SITE, LINKS, SEO_KEYWORDS, social } from "@/lib/data";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -16,8 +16,22 @@ export const metadata: Metadata = {
   },
   description: "Santosh Poudel, full-stack & AI developer from Nepal, builds SaaS products and DexBotX (a Discord bot), learns blockchain and shares work on GitHub and YouTube.",
   applicationName: "Santosh Poudel Portfolio",
-  authors: [{ name: "Santosh Poudel" }],
-  robots: { index: true, follow: true, "max-image-preview": "large" },
+  keywords: SEO_KEYWORDS,
+  authors: [{ name: "Santosh Poudel", url: SITE }],
+  creator: "Santosh Poudel",
+  publisher: "Santosh Poudel",
+  category: "technology",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [
@@ -27,7 +41,15 @@ export const metadata: Metadata = {
     ],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
-  alternates: { canonical: "/", types: { "application/rss+xml": `${SITE}/rss.xml` } },
+  alternates: {
+    canonical: "/",
+    languages: {
+      en: SITE,
+      "en-NP": SITE,
+      "x-default": SITE,
+    },
+    types: { "application/rss+xml": `${SITE}/rss.xml` },
+  },
   openGraph: {
     type: "profile",
     siteName: "Santosh Poudel",
@@ -66,7 +88,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="me" href={LINKS.github} />
         <link rel="me" href={LINKS.youtube} />
         <link rel="me" href={LINKS.facebook} />
+        <link rel="me" href={LINKS.githubAlt} />
+        <link rel="me" href={LINKS.verifiai} />
+        <link rel="me" href={LINKS.dexbotx} />
         <link rel="me" href={LINKS.brave} />
+        <link rel="me" href={LINKS.braveGateway} />
       </head>
       <body suppressHydrationWarning>
         <Preloader />

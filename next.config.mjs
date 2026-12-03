@@ -1,8 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  compress: true,
+  poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
+    contentDispositionType: "inline",
   },
   async redirects() {
     return [
@@ -29,8 +32,12 @@ const nextConfig = {
       { source: "/blog/web-development-work-of-santosh-poudel", destination: "/me", statusCode: 301 },
       { source: "/blog/why-work-with-santosh-poudel-web-development", destination: "/me", statusCode: 301 },
       { source: "/about", destination: "/me", statusCode: 301 },
+      { source: "/santosh-poudel", destination: "/me", statusCode: 301 },
+      { source: "/santoshpoudel", destination: "/me", statusCode: 301 },
       { source: "/verifiai", destination: "/projects/verifai", permanent: true },
       { source: "/verifyai", destination: "/projects/verifai", permanent: true },
+      { source: "/dexbotx", destination: "/projects/dexbotx", permanent: true },
+      { source: "/discord-bot", destination: "/projects/dexbotx", permanent: true },
       { source: "/feed.xml", destination: "/rss.xml", statusCode: 301 },
       { source: "/site.webmanifest", destination: "/manifest.webmanifest", statusCode: 301 },
     ];
@@ -45,6 +52,18 @@ const nextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
           { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
+        ],
+      },
+      {
+        source: "/img/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
+      {
+        source: "/(me|projects|projects/.*|blog|blog/.*)",
+        headers: [
+          { key: "X-Robots-Tag", value: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
         ],
       },
     ];

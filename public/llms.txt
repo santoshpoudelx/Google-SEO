@@ -13,13 +13,13 @@ VerifiAI is a separate product site at https://santoshpoudel06.com.np/.
 - [VerifiAI project](https://santosh2.com.np/projects/verifai): Project details and founder information.
 - [VerifiAI product site](https://santoshpoudel06.com.np/): Separate product website.
 - [DexBotX project](https://santosh2.com.np/projects/dexbotx): Discord bot features and project details.
+- [DexBotX live site](https://dexbotx.vercel.app/): All-in-one Discord bot and web dashboard.
 - [Projects](https://santosh2.com.np/#work): Project links and descriptions.
 - [Gallery](https://santosh2.com.np/#gallery): Photographs published on the official website.
-- [GitHub](https://github.com/santoshpoudelx): Public code and projects.
+- [GitHub (santoshpoudelx)](https://github.com/santoshpoudelx): Portfolio and web projects.
+- [GitHub (Iamsantoshpoudel)](https://github.com/Iamsantoshpoudel): DexBotX and open-source developer repositories.
 - [YouTube](https://www.youtube.com/@dexgamex1): Videos published under the DexGameX channel.
-- [Web3](https://santoshpoudel.brave): Web3 crypto and project site.
-- LinkedIn handle: santoshpoudelx; profile URL TODO — provide the verified URL.
-- WhatsApp username: santoshpoudelx; public contact URL not provided.
+- [Web3 (IPFS gateway)](https://bafybeifwzeorbku5pumh7fzjebfkvp4vt3dsjra6jsniu2ede6sh5nwryu.ipfs.inbrowser.link/): Browser-accessible link for the santoshpoudel.brave Web3 domain.
 
 ## Articles
 
