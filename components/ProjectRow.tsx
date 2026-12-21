@@ -28,9 +28,16 @@ export default function ProjectRow({ n, title, desc, href }: Props) {
     e.currentTarget.style.setProperty("--my", e.clientY - b.top + "px");
   };
 
+  const isExternal = href.startsWith("http");
+
   return (
-    <a href={href} target="_blank" rel="me noopener" onPointerMove={spot}
-      className={`${base} row-link hover:pl-[18px] hover:text-white`}>
+    <a
+      href={href}
+      target={isExternal ? "_blank" : undefined}
+      rel={isExternal ? "me noopener noreferrer" : undefined}
+      onPointerMove={spot}
+      className={`${base} row-link hover:pl-[18px] hover:text-white`}
+    >
       {inner}
     </a>
   );

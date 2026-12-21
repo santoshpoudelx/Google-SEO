@@ -10,7 +10,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint . --max-warnings 0",
-    "deploy:firestore-rules": "node scripts/deploy-firestore-rules.mjs"
+    "deploy:firestore-rules": "node scripts/deploy-firestore-rules.mjs",
+    "seo:indexnow": "node scripts/notify-indexnow.mjs"
   },
   "dependencies": {
     "firebase": "^12.19.0",

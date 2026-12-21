@@ -77,7 +77,7 @@ export default function InfiniteBlogReader({
               </h2>
             )}
             <p className="text-[.9rem]">
-              By <a href="/me">Santosh Poudel</a> &middot; Published <time dateTime={post.date}>{post.label} {post.date.slice(0, 4)}</time>
+              By <a href="/about">Santosh Poudel</a> &middot; Published <time dateTime={post.date}>{post.label} {post.date.slice(0, 4)}</time>
               {post.modified && <> &middot; Updated <time dateTime={post.modified}>{post.modified}</time></>}
             </p>
             <Image
@@ -127,6 +127,13 @@ export default function InfiniteBlogReader({
                   ))}
                 </ul>
               </section>
+            )}
+            {index === 0 && (
+              <aside aria-label="About the author" className="mt-6 border-t border-line pt-5 text-[.95rem]">
+                <p>
+                  Written by <a className={LINK} href="/about">Santosh Poudel</a>, a full-stack and AI developer from Nepal building SaaS tools, <a className={LINK} href="/projects/verifai">VerifiAI</a>, and the <a className={LINK} href="/projects/dexbotx">DexBotX Discord bot</a>. Explore the <a className={LINK} href="/">portfolio homepage</a> or browse all <a className={LINK} href="/projects">projects</a>.
+                </p>
+              </aside>
             )}
           </article>
         );

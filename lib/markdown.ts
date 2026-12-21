@@ -142,7 +142,7 @@ export function renderMarkdown(path: string): Response | null {
     );
   }
 
-  if (path === "/me") {
+  if (path === "/about") {
     const body = [
       "Santosh Poudel is a computer engineer, AI developer and web developer from Nepal. He builds websites, web applications and practical software products, with interests in artificial intelligence, digital content authenticity and online community tools.",
       "He founded VerifiAI, a project exploring tools for assessing digital content, and builds DexBotX, a Discord bot for moderation, automation and community updates.",
@@ -178,7 +178,7 @@ export function renderMarkdown(path: string): Response | null {
 
   if (path === "/privacy-policy") {
     const body = [
-      "Last updated: November 16, 2026",
+      "Last updated: December 21, 2026",
       "## About this policy",
       "This policy describes how the Santosh Poudel portfolio at santosh2.com.np handles information when you visit the site. It does not cover third-party websites you choose to visit through external links.",
       "## Information and site statistics",
@@ -186,8 +186,8 @@ export function renderMarkdown(path: string): Response | null {
       "To estimate a country code, the browser may request country.is. That service can receive your IP address as part of the request and return a two-letter country code; if the lookup fails, the counter uses XX. The country lookup is not a request for precise location.",
       `The portfolio does not currently use Google Analytics or advertising pixels. It has no account registration or contact form. If you email [${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL}), you choose what to include in that message and your email provider handles its delivery.`,
       "## Browser storage",
-      "The site uses localStorage for your theme preference, whether the preloader has been shown, and the date used to limit repeat visit counts. sessionStorage keeps blog post slugs read in the current browser session for recommendations; this reading history is not sent to the visitor counter. A service worker caches the offline page and same-site static assets for offline availability.",
-      "These features do not use an app-managed tracking cookie. You can clear browser storage or site data in your browser settings; doing so may reset your theme, preloader, reading recommendations, or visit-count marker. The visitor counter currently has no in-page opt-out.",
+      "The site uses localStorage for your theme preference and the date used to limit repeat visit counts. sessionStorage keeps blog post slugs read in the current browser session for recommendations; this reading history is not sent to the visitor counter. A service worker caches the offline page and same-site static assets for offline availability.",
+      "These features do not use an app-managed tracking cookie. You can clear browser storage or site data in your browser settings; doing so may reset your theme, reading recommendations, or visit-count marker. The visitor counter currently has no in-page opt-out.",
       "## Service providers and external links",
       "The site uses Vercel for hosting and, when configured, Google Firebase/Cloud Firestore for aggregate visit statistics. The country lookup is provided by country.is. These providers may process technical information such as connection data to operate and secure their services, under their own terms and privacy practices.",
       "- [Vercel Privacy Policy](https://vercel.com/legal/privacy-policy)",

@@ -7,6 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: ["/api/"],
         other: { "Content-Signal": "ai-train=yes, search=yes, ai-input=yes" },
       },
       {
@@ -16,16 +17,20 @@ export default function robots(): MetadataRoute.Robots {
           "ChatGPT-User",
           "ClaudeBot",
           "Claude-SearchBot",
+          "Claude-User",
           "PerplexityBot",
           "Google-Extended",
+          "Bingbot",
           "Applebot-Extended",
           "CCBot",
           "Googlebot-Image",
         ],
         allow: "/",
+        disallow: ["/api/"],
         other: { "Content-Signal": "ai-train=yes, search=yes, ai-input=yes" },
       },
     ],
+    host: SITE,
     sitemap: `${SITE}/sitemap.xml`,
   };
 }

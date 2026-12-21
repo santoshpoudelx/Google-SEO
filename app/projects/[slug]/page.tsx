@@ -3,8 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/PageShell";
-import { featuredProjects, SITE, verifiaiOrganizationLd } from "@/lib/data";
-import { fitMetaDescription, serializeJsonLd } from "@/lib/seo";
+import { featuredProjects, personLd, SITE, verifiaiOrganizationLd } from "@/lib/data";
+import { buildGraphJsonLd, fitMetaDescription, serializeJsonLd } from "@/lib/seo";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -49,12 +49,12 @@ export default async function ProjectDetailPage({ params }: Params) {
   const isVerifiAI = project.slug === "verifai";
   const projectLd = {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
+    "@type": project.slug === "dexbotx" ? "SoftwareApplication" : "WebApplication",
     "@id": `${SITE}/#project-${project.slug}`,
     name: project.title,
     description: project.description,
-    applicationCategory: project.slug === "verifai" ? "UtilitiesApplication" : "DeveloperApplication",
-    operatingSystem: "Web",
+    applicationCategory: project.slug === "verifai" ? "UtilitiesApplication" : "CommunicationApplication",
+    operatingSystem: project.slug === "dexbotx" ? "Web, Discord" : "Web",
     url: project.url,
     mainEntityOfPage: `${SITE}/projects/${project.slug}`,
     image: `${SITE}${project.image}`,
@@ -76,7 +76,7 @@ export default async function ProjectDetailPage({ params }: Params) {
 
   return (
     <PageShell wide title={project.title} crumbs={[{ name: "Projects", path: "/projects" }, { name: project.title, path: `/projects/${project.slug}` }]}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd([projectLd, ...(project.slug === "verifai" ? [verifiaiOrganizationLd] : []), ...(projectFaqLd ? [projectFaqLd] : [])]) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(buildGraphJsonLd([personLd, projectLd, ...(project.slug === "verifai" ? [verifiaiOrganizationLd] : []), ...(projectFaqLd ? [projectFaqLd] : [])])) }} />
       <div className="grid items-start gap-8 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
         <div className="grid min-w-0 content-start gap-5">
           <p className="max-w-[65ch] text-mute">{project.description}</p>
@@ -128,6 +128,11 @@ export default async function ProjectDetailPage({ params }: Params) {
           {project.slug === "verifai" && (
             <p className="text-mute">
               Read <Link href="/blog/what-is-verifiai" className="text-hot underline underline-offset-4">why I built VerifiAI</Link> and <Link href="/blog/ai-blockchain-and-digital-content-provenance" className="text-hot underline underline-offset-4">how provenance relates to AI content</Link>.
+            </p>
+          )}
+          {project.slug === "dexbotx" && (
+            <p className="text-mute">
+              Read <Link href="/blog/building-dexbotx-discord-bot" className="text-hot underline underline-offset-4">how I built DexBotX</Link> or learn more <Link href="/about" className="text-hot underline underline-offset-4">about Santosh Poudel</Link>.
             </p>
           )}
           {project.faqs && (

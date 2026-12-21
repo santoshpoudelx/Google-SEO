@@ -3,7 +3,7 @@ Santosh Poudel | Google SEO Project
 Personal portfolio of Santosh Poudel, AI developer and founder of VerifiAI. Built with Next.js (App Router), TypeScript, Tailwind CSS v4 and Firebase.
 
 Features
-Animated portfolio: preloader, particle hero, scroll reveals, text scramble, parallax gallery, marquee
+Animated portfolio: particle hero, scroll reveals, text scramble, parallax gallery, marquee
 Light and dark theme, remembered in localStorage
 Installable PWA with offline support (service worker and offline page)
 Anonymous visitor counting with Firebase Firestore (date and country only, no IP addresses)

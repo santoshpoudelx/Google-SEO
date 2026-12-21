@@ -10,6 +10,10 @@ import {
   SEO_CONTENT_LAST_MODIFIED,
 } from "@/lib/data";
 
+function uniqueImages(urls: string[]): string[] {
+  return Array.from(new Set(urls));
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const featuredPosts = [...posts]
     .sort((first, second) => second.date.localeCompare(first.date))
@@ -19,42 +23,60 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: SITE,
       lastModified: SEO_CONTENT_LAST_MODIFIED,
-      images: [
-        `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+      changeFrequency: "weekly",
+      priority: 1.0,
+      images: uniqueImages([
+        `${SITE}/img/santosh-poudel.jpg`,
+        `${SITE}/img/santosh-poudel-og-image.jpg`,
         `${SITE}/img/santosh-poudel-og.jpg`,
         ...gallery.map((image) => `${SITE}${image.src}`),
-      ],
+      ]),
     },
     {
-      url: `${SITE}/me`,
+      url: `${SITE}/about`,
       lastModified: SEO_CONTENT_LAST_MODIFIED,
-      images: [
-        `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+      changeFrequency: "weekly",
+      priority: 0.95,
+      images: uniqueImages([
+        `${SITE}/img/santosh-poudel.jpg`,
         ...profileGallery.map((image) => `${SITE}${image.src}`),
         ...featuredProjects.map((project) => `${SITE}${project.image}`),
         ...featuredPosts.map((post) => `${SITE}${post.image}`),
-      ],
+      ]),
     },
-    { url: `${SITE}/privacy-policy`, lastModified: PRIVACY_POLICY_LAST_MODIFIED.date },
     {
       url: `${SITE}/projects`,
       lastModified: SEO_CONTENT_LAST_MODIFIED,
-      images: featuredPosts.map((post) => `${SITE}${post.image}`),
+      changeFrequency: "weekly",
+      priority: 0.9,
+      images: uniqueImages(featuredProjects.map((project) => `${SITE}${project.image}`)),
     },
     ...featuredProjects.map((project) => ({
       url: `${SITE}/projects/${project.slug}`,
       lastModified: project.modified,
-      images: [`${SITE}${project.image}`],
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+      images: uniqueImages([`${SITE}${project.image}`]),
     })),
     {
       url: `${SITE}/blog`,
       ...(BLOG_CONTENT_LAST_MODIFIED ? { lastModified: BLOG_CONTENT_LAST_MODIFIED } : {}),
-      images: posts.map((post) => `${SITE}${post.image}`),
+      changeFrequency: "weekly",
+      priority: 0.85,
+      images: uniqueImages(posts.map((post) => `${SITE}${post.image}`)),
     },
     ...posts.map((post) => ({
       url: `${SITE}/blog/${post.slug}`,
-      ...(post.modified ? { lastModified: post.modified } : {}),
-      images: [`${SITE}${post.image}`],
+      lastModified: post.modified ?? post.date,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+      images: uniqueImages([`${SITE}${post.image}`]),
     })),
+    {
+      url: `${SITE}/privacy-policy`,
+      lastModified: PRIVACY_POLICY_LAST_MODIFIED.date,
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
   ];
 }

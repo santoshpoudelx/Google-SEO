@@ -154,7 +154,7 @@
   }
   .floating-nav .nav-links { flex: 0 0 auto; gap: 0; margin-right: auto; }
   .floating-nav .nav-link:nth-child(n + 2) { display: none; }
-  .floating-nav .nav-link[href="/me"] { display: none; }
+  .floating-nav .nav-link[href="/about"] { display: none; }
   .floating-nav .nav-link { width: 36px; min-width: 36px; gap: 0; padding: 0; }
   .floating-nav .nav-link svg { display: block; }
   .floating-nav .nav-link-label { max-width: 0; opacity: 0; }
@@ -319,16 +319,6 @@ body::after { content: ""; position: fixed; inset: -60%; opacity: .07; pointer-e
   75% { transform: translate(-2%, -1%); } 100% { transform: translate(3%, 3%); }
 }
 
-/* preloader */
-#pre { position: fixed; inset: 0; z-index: 300; background: var(--ink); color: var(--bg); display: grid; place-items: center;
-  opacity: 1; transition: opacity .2s ease; animation: pfail 0s 5s forwards; }
-html.preloader-seen #pre { display: none; }
-#pre.gone { opacity: 0; pointer-events: none; }
-@keyframes pfail { to { visibility: hidden; } }
-#pre b { font: 800 clamp(5rem, 24vw, 17rem)/.9 var(--font-display); display: block; }
-#pre span { font-weight: 600; }
-#pre i { position: absolute; left: 0; bottom: 0; height: 6px; background: var(--b); }
-
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation: none !important; transition: none !important; }
@@ -336,6 +326,6 @@ html.preloader-seen #pre { display: none; }
   .rv, .rv-c, .big-w { opacity: 1; transform: none; filter: none; }
   .hero-i { transform: none; }
   .mq-track { animation: mq 70s linear infinite !important; }
-  #pre, body::after { display: none; }
+  body::after { display: none; }
   .frame, .hero-line, .gal-fig { translate: none; }
 }

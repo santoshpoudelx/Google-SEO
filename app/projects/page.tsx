@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
-import { featuredProjects, LINK, posts, SITE, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
-import { serializeJsonLd } from "@/lib/seo";
+import { featuredProjects, LINK, personLd, posts, SITE, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
+import { buildGraphJsonLd, serializeJsonLd } from "@/lib/seo";
 
 const pageTitle = "AI Projects";
 const title = `${pageTitle} | Santosh Poudel`;
@@ -69,7 +69,7 @@ export default function ProjectsPage() {
 
   return (
     <PageShell wide title="Projects by Santosh Poudel" crumbs={[{ name: "Projects", path: "/projects" }]}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd([projectsPageLd, itemListLd]) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(buildGraphJsonLd([personLd, projectsPageLd, itemListLd])) }} />
       <p className="max-w-[60ch] text-mute">
         These are the projects I am actively building or documenting as part of my work in AI tools, automation, and practical web products.
       </p>
