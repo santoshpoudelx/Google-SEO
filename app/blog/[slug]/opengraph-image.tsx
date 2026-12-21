@@ -5,7 +5,6 @@ import { ImageResponse } from "next/og";
 import { posts } from "@/lib/data";
 import { buildBlogSeoTitle, fitMetaDescription } from "@/lib/seo";
 
-/* eslint-disable @next/next/no-img-element -- ImageResponse renders embedded local images through native img tags. */
 export const runtime = "nodejs";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";

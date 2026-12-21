@@ -37,4 +37,11 @@ export default [
       "no-empty": "off",
     },
   },
+  {
+    files: ["app/blog/*/opengraph-image.tsx"],
+    rules: {
+      // ImageResponse requires native img elements for embedded artwork.
+      "@next/next/no-img-element": "off",
+    },
+  },
 ];
