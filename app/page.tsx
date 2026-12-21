@@ -85,14 +85,14 @@ export default function Home() {
       <Hero />
 
       <section id="about" className={S}>
-        <a href="/me" className="no-underline text-inherit">
+        <a href="/about" className="no-underline text-inherit">
           <Scramble as="h2" className={LAB}>About Santosh Poudel</Scramble>
         </a>
         <BigText text="Santosh Poudel is a full-stack web and AI developer from Nepal and a computer engineering diploma holder. He builds SaaS products, AI tools, and Discord applications such as DexBotX, and founded VerifiAI, a project exploring digital content authenticity. He shares his work and learning through projects, articles, GitHub, and YouTube." />
         <p className="mt-5 max-w-[68ch] text-mute">
           He is learning blockchain development with Ethereum, Sui, and Solana. Find his projects and code on <a className={LINK} href={LINKS.github} target="_blank" rel="me noopener noreferrer">GitHub</a>, watch his work on <a className={LINK} href={LINKS.youtube} target="_blank" rel="me noopener noreferrer">YouTube</a>, or use the social links and contact details below.
         </p>
-        <p className="mt-5"><a className={LINK} href="/me">Read my personal profile</a></p>
+        <p className="mt-5"><a className={LINK} href="/about">Read my personal profile</a></p>
         <Scramble as="h2" className={`${LAB} mt-[60px]`}>Frequently asked questions</Scramble>
         <Reveal as="div" className="mt-5 grid grid-cols-1 gap-[clamp(24px,5vw,80px)] md:grid-cols-2">
           {faq.map((f) => (
@@ -113,7 +113,7 @@ export default function Home() {
         <p className={`${BIG} rv-c max-w-[26ch]`}>Making it easier to tell human work from AI-made content.</p>
         <div className="mt-[34px] max-w-[62ch] text-mute [&>p+p]:mt-3.5">
           <p className="rv-c">I founded VerifiAI to explore ways of checking digital content as AI-generated media becomes more common. I am developing the project with a focus on making these checks practical and clear about their limits.</p>
-          <p className="rv-c">Visit <a className={LINK} href={LINKS.verifiai} target="_blank" rel="me noopener noreferrer">VerifiAI</a>, the separate product site, or explore <a className={LINK} href="/me">my profile and projects</a>.</p>
+          <p className="rv-c">Visit <a className={LINK} href={LINKS.verifiai} target="_blank" rel="me noopener noreferrer">VerifiAI</a>, the separate product site, or explore <a className={LINK} href="/about">my profile and projects</a>.</p>
         </div>
       </Reveal>
 

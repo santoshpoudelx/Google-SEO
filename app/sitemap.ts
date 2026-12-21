@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ]),
     },
     {
-      url: `${SITE}/me`,
+      url: `${SITE}/about`,
       lastModified: SEO_CONTENT_LAST_MODIFIED,
       changeFrequency: "weekly",
       priority: 0.95,

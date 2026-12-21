@@ -1,8 +1,8 @@
 export const SITE = "https://santosh2.com.np";
 export const SEO_CONTENT_LAST_MODIFIED = "2026-12-03";
 export const PRIVACY_POLICY_LAST_MODIFIED = {
-  date: "2026-11-16",
-  label: "November 16, 2026",
+  date: "2026-12-21",
+  label: "December 21, 2026",
 } as const;
 // TODO: move this contact address to the santosh2.com.np domain when one is available.
 export const CONTACT_EMAIL = "hi@santoshpoudel06.com.np";
@@ -41,7 +41,7 @@ export const SEO_KEYWORDS = [
 ];
 
 export const nav = [
-  { href: "/me", label: "Me" },
+  { href: "/about", label: "About" },
   { href: "/#gallery", label: "Gallery" },
   { href: "/projects", label: "Projects" },
   { href: "/blog", label: "Blog" },

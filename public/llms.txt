@@ -9,7 +9,7 @@ VerifiAI is a separate product site at https://santoshpoudel06.com.np/.
 
 ## Profile
 
-- [About Santosh Poudel](https://santosh2.com.np/me): Background, work and links.
+- [About Santosh Poudel](https://santosh2.com.np/about): Background, work and links.
 - [VerifiAI project](https://santosh2.com.np/projects/verifai): Project details and founder information.
 - [VerifiAI product site](https://santoshpoudel06.com.np/): Separate product website.
 - [DexBotX project](https://santosh2.com.np/projects/dexbotx): Discord bot features and project details.

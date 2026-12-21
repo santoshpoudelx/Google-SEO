@@ -77,13 +77,13 @@ export default function PrivacyPolicyPage() {
         <h2>Browser storage</h2>
         <p>The site uses browser storage for these functions:</p>
         <ul className="list-disc space-y-2 pl-6">
-          <li><code>localStorage</code> saves your theme preference, whether the preloader has been shown, and the date used to limit repeat visit counts.</li>
+          <li><code>localStorage</code> saves your theme preference and the date used to limit repeat visit counts.</li>
           <li><code>sessionStorage</code> keeps the blog post slugs you have read in the current browser session so the site can recommend other posts. This reading history is not sent to the visitor counter.</li>
           <li>A service worker caches the offline page and same-site static assets so they can be available when you are offline.</li>
         </ul>
         <p>
           These features do not use an app-managed tracking cookie. You can clear browser storage or site data in your
-          browser settings; doing so may reset your theme, preloader, reading recommendations, or visit-count marker.
+          browser settings; doing so may reset your theme, reading recommendations, or visit-count marker.
           The visitor counter currently has no in-page opt-out. Clearing its date marker may cause a later visit to be
           counted again, and blocking local storage does not necessarily disable counting.
         </p>

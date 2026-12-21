@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
-import Preloader from "@/components/Preloader";
 import DeferredEffects from "@/components/DeferredEffects";
 import Header from "@/components/Header";
 import ServiceWorker from "@/components/ServiceWorker";
@@ -84,7 +83,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="shortcut icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
-        <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;if(localStorage.getItem('preloader-shown')==='1')document.documentElement.classList.add('preloader-seen')}catch(e){}" }} />
+        <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}" }} />
         <link rel="me" href={LINKS.github} />
         <link rel="me" href={LINKS.youtube} />
         <link rel="me" href={LINKS.facebook} />
@@ -95,7 +94,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="me" href={LINKS.braveGateway} />
       </head>
       <body suppressHydrationWarning>
-        <Preloader />
         <DeferredEffects />
         <ServiceWorker />
         <Header />
@@ -129,7 +127,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </div>
           <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-5 gap-y-2">
             <a href="/" className="hover:text-hot">Home</a>
-            <a href="/me" className="hover:text-hot">About / Profile</a>
+            <a href="/about" className="hover:text-hot">About / Profile</a>
             <a href="/projects" className="hover:text-hot">Projects</a>
             <a href="/blog" className="hover:text-hot">Blog</a>
             <a href="/#find" className="hover:text-hot">Contact</a>

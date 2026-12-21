@@ -12,12 +12,12 @@ const description = "Santosh Poudel is a computer engineer, AI developer and web
 export const metadata: Metadata = {
   title: pageTitle,
   description,
-  alternates: { canonical: "/me" },
+  alternates: { canonical: "/about" },
   openGraph: {
     type: "profile",
     siteName: "Santosh Poudel",
     locale: "en_US",
-    url: `${SITE}/me`,
+    url: `${SITE}/about`,
     title,
     description,
     images: [{ url: "/img/santosh-poudel-og.jpg", width: 1200, height: 630, alt: "Santosh Poudel, full-stack and AI developer from Nepal" }],
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function MePage() {
+export default function AboutPage() {
   const featuredPosts = [...posts]
     .sort((first, second) => second.date.localeCompare(first.date))
     .slice(0, 3);
@@ -38,8 +38,8 @@ export default function MePage() {
   const profileLd = {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
-    "@id": `${SITE}/me#profile`,
-    url: `${SITE}/me`,
+    "@id": `${SITE}/about#profile`,
+    url: `${SITE}/about`,
     name: "Santosh Poudel's personal profile",
     mainEntity: { "@id": `${SITE}/#person` },
     primaryImageOfPage: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
@@ -78,7 +78,7 @@ export default function MePage() {
   };
 
   return (
-    <PageShell wide title="Santosh Poudel" crumbs={[{ name: "Me", path: "/me" }]}>
+    <PageShell wide title="Santosh Poudel" crumbs={[{ name: "About", path: "/about" }]}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd([personArticlesLd, profileLd, projectsLd]) }} />
 
       <section className="grid items-center gap-8 sm:grid-cols-[minmax(190px,300px)_1fr]">

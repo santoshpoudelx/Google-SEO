@@ -2,7 +2,7 @@
 
 Canonical profile website: https://santosh2.com.np/
 VerifiAI product website: https://santoshpoudel06.com.np/
-Profile page: https://santosh2.com.np/me
+Profile page: https://santosh2.com.np/about
 
 ## Short biography
 
@@ -98,7 +98,7 @@ All articles: https://santosh2.com.np/blog
 
 ## Sources and crawler discovery
 
-- About and profile: https://santosh2.com.np/me
+- About and profile: https://santosh2.com.np/about
 - Projects: https://santosh2.com.np/#work
 - VerifiAI project details: https://santosh2.com.np/projects/verifai
 - DexBotX project details: https://santosh2.com.np/projects/dexbotx
