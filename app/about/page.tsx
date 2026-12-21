@@ -42,7 +42,7 @@ export default function AboutPage() {
     url: `${SITE}/about`,
     name: "Santosh Poudel's personal profile",
     mainEntity: { "@id": `${SITE}/#person` },
-    primaryImageOfPage: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+    primaryImageOfPage: `${SITE}/img/santosh-poudel.jpg`,
     dateModified: SEO_CONTENT_LAST_MODIFIED,
   };
   const projectsLd = {
@@ -83,9 +83,9 @@ export default function AboutPage() {
 
       <section className="grid items-center gap-8 sm:grid-cols-[minmax(190px,300px)_1fr]">
         <Image
-          src="/img/santosh-poudel-web-developer-nepal.jpg"
-          alt="Santosh Poudel, computer engineer, AI developer and web developer from Nepal"
-          title="Santosh Poudel, computer engineer, AI developer and web developer from Nepal"
+          src="/img/santosh-poudel.jpg"
+          alt="Santosh Poudel, full-stack and AI developer from Nepal"
+          title="Santosh Poudel, full-stack and AI developer from Nepal"
           width={600}
           height={800}
           sizes="(max-width: 640px) 100vw, 300px"

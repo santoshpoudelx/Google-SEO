@@ -30,7 +30,7 @@ export default function PageShell({
           <span key={c.path}> / <a href={c.path} className="no-underline hover:text-hot">{c.name}</a></span>
         ))}
       </nav>
-      <h1 className="mb-10 text-[clamp(2.2rem,6vw,4.5rem)] leading-[1] uppercase">{title}</h1>
+      <h1 className="mb-10 break-words text-[clamp(2.2rem,6vw,4.5rem)] leading-[1] uppercase">{title}</h1>
       <div className="grid gap-5 text-mute [&_h2]:mt-8 [&_h2]:text-[clamp(1.4rem,3vw,2.1rem)] [&_h2]:leading-[1.05] [&_h2]:text-ink">
         {children}
       </div>

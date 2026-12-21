@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import PageShell from "@/components/PageShell";
 import SessionRecommendations from "@/components/SessionRecommendations";
-import { BLOG_CONTENT_LAST_MODIFIED, posts, SITE } from "@/lib/data";
-import { fitMetaDescription, serializeJsonLd } from "@/lib/seo";
+import { BLOG_CONTENT_LAST_MODIFIED, personLd, posts, SITE } from "@/lib/data";
+import { buildGraphJsonLd, fitMetaDescription, serializeJsonLd } from "@/lib/seo";
 
 const pageTitle = "AI, Web Development & VerifiAI Articles";
 const title = `${pageTitle} | Santosh Poudel`;
@@ -57,7 +57,7 @@ export default function Blog() {
   };
   return (
     <PageShell wide title="Blog" crumbs={[{ name: "Blog", path: "/blog" }]}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(blogLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(buildGraphJsonLd([personLd, blogLd])) }} />
       <SessionRecommendations posts={posts} />
       <ul className="grid gap-6">
         {posts.map((p, index) => {

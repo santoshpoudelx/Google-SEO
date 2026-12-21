@@ -50,9 +50,9 @@ export default function Hero() {
           </svg>
         ) : (
           <Image
-            src="/img/santosh-poudel-web-developer-nepal.jpg"
-            alt="Santosh Poudel, computer engineer and web developer from Nepal"
-            title="Santosh Poudel, computer engineer and web developer from Nepal"
+            src="/img/santosh-poudel.jpg"
+            alt="Santosh Poudel, full-stack and AI developer from Nepal"
+            title="Santosh Poudel, full-stack and AI developer from Nepal"
             width={600}
             height={800}
             sizes="(max-width: 767px) 34vw, (max-width: 1153px) 26vw, 300px"

@@ -128,6 +128,13 @@ export default function InfiniteBlogReader({
                 </ul>
               </section>
             )}
+            {index === 0 && (
+              <aside aria-label="About the author" className="mt-6 border-t border-line pt-5 text-[.95rem]">
+                <p>
+                  Written by <a className={LINK} href="/about">Santosh Poudel</a>, a full-stack and AI developer from Nepal building SaaS tools, <a className={LINK} href="/projects/verifai">VerifiAI</a>, and the <a className={LINK} href="/projects/dexbotx">DexBotX Discord bot</a>. Explore the <a className={LINK} href="/">portfolio homepage</a> or browse all <a className={LINK} href="/projects">projects</a>.
+                </p>
+              </aside>
+            )}
           </article>
         );
       })}

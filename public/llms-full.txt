@@ -69,7 +69,6 @@ YouTube: https://www.youtube.com/@dexgamex1
 Facebook: https://www.facebook.com/santoshpoudelx
 Web3 domain: https://santoshpoudel.brave
 Web3 (IPFS gateway): https://bafybeifwzeorbku5pumh7fzjebfkvp4vt3dsjra6jsniu2ede6sh5nwryu.ipfs.inbrowser.link/ — browser-accessible link for the Web3 domain.
-LinkedIn handle: santoshpoudelx; profile URL TODO — provide the verified URL.
 WhatsApp username: santoshpoudelx; public contact URL not provided.
 
 ## Articles by topic
@@ -85,14 +84,29 @@ WhatsApp username: santoshpoudelx; public contact URL not provided.
 
 ### Blockchain and web development
 
+- Blockchain in Nepal: Use Cases Beyond Cryptocurrency: https://santosh2.com.np/blog/blockchain-in-nepal-beyond-crypto
 - Learning Ethereum, Sui and Solana as a developer from Nepal: https://santosh2.com.np/blog/learning-ethereum-sui-solana-from-nepal
 - The future of blockchain beyond cryptocurrency: https://santosh2.com.np/blog/future-of-blockchain-beyond-cryptocurrency
 - Web design tips for beginners in Nepal: https://santosh2.com.np/blog/web-design-tips-for-beginners-in-nepal
 - Starting with a computer engineering diploma: https://santosh2.com.np/blog/starting-with-a-computer-engineering-diploma
 
-### SaaS development
+### SaaS, Discord bots and technology
 
+- Building DexBotX: a Discord bot for server automation: https://santosh2.com.np/blog/building-dexbotx-discord-bot
 - Building a SaaS as a developer in Nepal: https://santosh2.com.np/blog/building-a-saas-as-a-developer-in-nepal
+- Anthropic IPO 2026: What a Record AI Listing Signals: https://santosh2.com.np/blog/anthropic-ipo-what-it-means-for-ai
+- GTA 6 Launch Day: Release Date, Platforms and Confirmed Details: https://santosh2.com.np/blog/gta-6-launch-day-confirmed-details
+
+### Nepal technology, fintech and digital infrastructure
+
+- Crypto in Nepal: Why It Is Illegal and What Regulation Could Change: https://santosh2.com.np/blog/crypto-regulation-in-nepal
+- Why International Payments Are Difficult in Nepal: https://santosh2.com.np/blog/international-payments-in-nepal
+- Nepal's Digital Payments in 2026: QR, Wallets and Trust: https://santosh2.com.np/blog/nepal-digital-payments-2026-qr-wallets
+- Nepal Fintech Innovation in 2026: Build Trust Before Features: https://santosh2.com.np/blog/nepal-fintech-innovation-2026
+- AI and Digital Tourism in Nepal: Useful Tools, Real Safety: https://santosh2.com.np/blog/nepal-ai-tourism-digital-resilience
+- Nepal's Hydropower Story Needs a Smarter Grid: https://santosh2.com.np/blog/nepal-hydropower-digital-grid
+- Nepal Wellness Year 2027: Turning a Campaign Into Better Travel: https://santosh2.com.np/blog/nepal-wellness-year-2027-tourism
+- Pokhara to Dubai: What a Direct Flight Could Change: https://santosh2.com.np/blog/pokhara-dubai-direct-flight-nepal
 
 All articles: https://santosh2.com.np/blog
 

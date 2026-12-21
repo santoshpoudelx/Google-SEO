@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1.0,
       images: uniqueImages([
-        `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+        `${SITE}/img/santosh-poudel.jpg`,
         `${SITE}/img/santosh-poudel-og-image.jpg`,
         `${SITE}/img/santosh-poudel-og.jpg`,
         ...gallery.map((image) => `${SITE}${image.src}`),
@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.95,
       images: uniqueImages([
-        `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+        `${SITE}/img/santosh-poudel.jpg`,
         ...profileGallery.map((image) => `${SITE}${image.src}`),
         ...featuredProjects.map((project) => `${SITE}${project.image}`),
         ...featuredPosts.map((post) => `${SITE}${post.image}`),
@@ -67,7 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...posts.map((post) => ({
       url: `${SITE}/blog/${post.slug}`,
-      ...(post.modified ? { lastModified: post.modified } : {}),
+      lastModified: post.modified ?? post.date,
       changeFrequency: "monthly" as const,
       priority: 0.8,
       images: uniqueImages([`${SITE}${post.image}`]),

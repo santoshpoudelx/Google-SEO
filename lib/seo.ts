@@ -20,3 +20,7 @@ export function fitMetaDescription(value: string, maxLength = 159): string {
   const lastSpace = truncated.lastIndexOf(" ");
   return `${truncated.slice(0, lastSpace > 0 ? lastSpace : maxLength - 1).trimEnd()}…`;
 }
+
+export function buildBlogSeoTitle(post: { title: string; metaTitle?: string }): string {
+  return `Santosh Poudel | ${post.metaTitle ?? post.title}`;
+}

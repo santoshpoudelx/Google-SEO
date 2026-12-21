@@ -42,11 +42,6 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "/",
-    languages: {
-      en: SITE,
-      "en-NP": SITE,
-      "x-default": SITE,
-    },
     types: { "application/rss+xml": `${SITE}/rss.xml` },
   },
   openGraph: {
@@ -127,7 +122,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </div>
           <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-5 gap-y-2">
             <a href="/" className="hover:text-hot">Home</a>
-            <a href="/about" className="hover:text-hot">About / Profile</a>
+            <a href="/about" className="hover:text-hot">About</a>
             <a href="/projects" className="hover:text-hot">Projects</a>
             <a href="/blog" className="hover:text-hot">Blog</a>
             <a href="/#find" className="hover:text-hot">Contact</a>

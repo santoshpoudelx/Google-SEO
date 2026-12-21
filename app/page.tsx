@@ -14,11 +14,6 @@ export const metadata: Metadata = {
   keywords: SEO_KEYWORDS,
   alternates: {
     canonical: SITE,
-    languages: {
-      en: SITE,
-      "en-NP": SITE,
-      "x-default": SITE,
-    },
     types: { "application/rss+xml": `${SITE}/rss.xml` },
   },
   openGraph: {
@@ -48,7 +43,7 @@ export default function Home() {
     url: SITE,
     name: "Santosh Poudel",
     mainEntity: { "@id": `${SITE}/#person` },
-    primaryImageOfPage: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+    primaryImageOfPage: `${SITE}/img/santosh-poudel.jpg`,
     dateModified: SEO_CONTENT_LAST_MODIFIED,
   };
   const faqLd = {

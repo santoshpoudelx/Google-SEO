@@ -1,5 +1,5 @@
 export const SITE = "https://santosh2.com.np";
-export const SEO_CONTENT_LAST_MODIFIED = "2026-12-03";
+export const SEO_CONTENT_LAST_MODIFIED = "2026-12-21";
 export const PRIVACY_POLICY_LAST_MODIFIED = {
   date: "2026-12-21",
   label: "December 21, 2026",
@@ -50,7 +50,7 @@ export const nav = [
 export const gallery = [
   { src: "/img/santosh-poudel-portrait.jpg", alt: "Portrait of Santosh Poudel, computer engineer from Nepal", cap: "Portrait" },
   { src: "/img/santosh-poudel-natural-light.jpg", alt: "Santosh Poudel photographed in natural light", cap: "Natural light" },
-  { src: "/img/santosh-poudel-web-developer-nepal.jpg", alt: "Close-up portrait of web developer Santosh Poudel", cap: "Close-up" },
+  { src: "/img/santosh-poudel.jpg", alt: "Santosh Poudel, full-stack and AI developer from Nepal", cap: "Close-up" },
 ];
 
 export const profileGallery = [
@@ -132,7 +132,11 @@ export const featuredProjects = [
     faqs: [
       {
         question: "What is DexBotX?",
-        answer: "DexBotX is a Discord bot project for self-managing moderation, welcome flows, role automation, AI chat, creator notifications, and server administration.",
+        answer: "DexBotX is a Discord bot project built by Santosh Poudel for self-managing moderation, welcome flows, role automation, AI chat, creator notifications, and server administration.",
+      },
+      {
+        question: "Who built DexBotX?",
+        answer: "DexBotX was built by Santosh Poudel, a full-stack web and AI developer from Nepal.",
       },
       {
         question: "Does DexBotX replace server administrators?",
@@ -189,12 +193,140 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    date: "2026-12-21",
+    label: "21 Dec",
+    slug: "crypto-regulation-in-nepal",
+    title: "Crypto in Nepal: Why It Is Illegal and What Regulation Could Change",
+    metaTitle: "Is Crypto Illegal in Nepal? Rules and Blockchain Policy",
+    image: "/blog/blockchain-future.png",
+    imageAlt: "Original illustration of connected blocks in a distributed ledger",
+    topics: ["crypto illegal in Nepal", "cryptocurrency law Nepal", "crypto regulation Nepal", "blockchain policy Nepal", "digital currency Nepal"],
+    body: [
+      "Nepal Rastra Bank's public notice on virtual currency and cryptocurrency says transactions involving them are illegal in Nepal. That is the position to follow unless the relevant authorities change it. The policy discussion also needs an important distinction: private crypto assets, blockchain software, and a central bank digital currency (CBDC) are different things. Nepal can study new technology without treating crypto trading as lawful today.",
+    ],
+    sections: [
+      {
+        heading: "What Nepal's current notice says",
+        paragraphs: [
+          "Nepal Rastra Bank's 2022 notice identifies virtual-currency and cryptocurrency transactions as illegal. It is an official warning, not a proposal to regulate crypto exchanges. Rules can change, so anyone making a legal decision should check the latest NRB notices and seek qualified local advice.",
+          "The notice should not be read as proof that every blockchain project or software experiment is a cryptocurrency transaction. The activity matters: a shared database or ledger can be developed without issuing, buying, selling, or using a private token.",
+        ],
+      },
+      {
+        heading: "Why regulators are cautious about private crypto",
+        paragraphs: [
+          "Crypto assets can move value across borders and may be difficult to supervise through ordinary foreign-exchange channels. Prices can also change sharply, and users may have little practical recourse if an exchange fails, a wallet is compromised, or a token turns out to be fraudulent.",
+          "Public blockchains are often traceable, but wallet addresses do not automatically identify the people behind them. That can make anti-money-laundering checks, sanctions screening, tax reporting, and accountability more complicated when activity crosses borders.",
+          "These are common risks that a policy framework would need to assess; they should not be presented as a complete explanation of every reason behind Nepal's current rule. Protecting consumers and the financial system has to be weighed alongside innovation.",
+        ],
+      },
+      {
+        heading: "Blockchain is not the same as cryptocurrency",
+        paragraphs: [
+          "A blockchain is one way to maintain a shared, ordered record. A project can use that approach without creating a publicly traded coin, and in many cases a conventional database may be simpler, faster, and easier to govern. The right design depends on the problem and on who needs to verify the record.",
+          "A CBDC is different again: it would be digital money issued by the central bank, rather than a privately issued or decentralized crypto asset. NRB has published a public-consultation paper on possible CBDC policy goals and design for Nepal. That research is not an announcement that a CBDC has launched or that private crypto is permitted.",
+        ],
+      },
+      {
+        heading: "Why Nepal could consider clear, regulated rules",
+        paragraphs: [
+          "A defined legal framework could let policymakers evaluate specific use cases instead of treating every form of distributed-ledger technology as identical. It could also give legitimate businesses, software builders, and consumers a clear answer about which activities are allowed, which require a licence, and what protections apply.",
+          "If Nepal ever permits crypto-asset services, rules could set licensing and capital requirements, customer-asset custody standards, clear risk disclosures, complaint and refund processes, tax reporting, and anti-money-laundering controls. Cross-border transfers and foreign-exchange rules would need explicit treatment rather than being left unclear.",
+        ],
+      },
+      {
+        heading: "A careful path is better than blanket adoption",
+        paragraphs: [
+          "A prudent first step would be public consultation and tightly supervised pilots for well-defined problems, with limits, audits, consumer safeguards, and a review before any wider rollout. Blockchain research and non-token software pilots can be considered separately from permission to trade private crypto assets.",
+          "Digital money will continue to evolve, but that does not make private cryptocurrency the only or inevitable future. Instant payment systems, digital wallets, tokenized assets, and central-bank digital currencies are different approaches with different risks. Nepal should compare evidence and local needs before choosing which, if any, to support.",
+        ],
+      },
+      {
+        heading: "What people should do now",
+        paragraphs: [
+          "This article argues for a careful policy discussion; it does not change Nepal's current rules or give permission to buy, sell, or use cryptocurrency. Until the law and NRB directions change, follow the current official notices and avoid relying on unofficial workarounds. This is general information, not legal or financial advice.",
+        ],
+      },
+    ],
+    references: [
+      { label: "Nepal Rastra Bank notice on virtual currency and cryptocurrency (2022)", url: "https://www.nrb.org.np/contents/uploads/2022/08/FXMD-Notice-2_207980_Cryptocurrecy.pdf" },
+      { label: "Nepal Rastra Bank public consultation paper on CBDC for Nepal", url: "https://www.nrb.org.np/cmd/central-bank-digital-currency-cbdc-identifying-appropriate-policy-goals-and-design-for-nepal-public-consultation-document/cbdc-for-nepal" },
+      { label: "Nepal Rastra Bank Foreign Exchange Management Department", url: "https://www.nrb.org.np/fxm/" },
+      { label: "Nepal Rastra Bank Payment Systems Department", url: "https://www.nrb.org.np/psd/" },
+    ],
+    related: [
+      { label: "Blockchain in Nepal: use cases beyond cryptocurrency", url: "/blog/blockchain-in-nepal-beyond-crypto" },
+      { label: "The future of blockchain beyond cryptocurrency", url: "/blog/future-of-blockchain-beyond-cryptocurrency" },
+      { label: "International payments in Nepal: rules and access", url: "/blog/international-payments-in-nepal" },
+    ],
+  },
+  {
+    date: "2026-12-21",
+    label: "21 Dec",
+    slug: "international-payments-in-nepal",
+    title: "Why International Payments Are Difficult in Nepal",
+    metaTitle: "International Payments in Nepal: Rules and Access",
+    image: "/blog/nepal-fintech-innovation-2026.png",
+    imageAlt: "Original illustration of a mobile finance app connected to a fintech network",
+    topics: ["international payments Nepal", "cross-border payments Nepal", "foreign exchange rules Nepal", "online payments Nepal", "freelance payments Nepal"],
+    body: [
+      "Paying an overseas software provider, buying online services, or receiving money from a foreign client can be harder than making a domestic QR payment in Nepal. But it is too broad to say international payments do not exist: cross-border transfers operate through banks, remittance services, and other authorized channels. The difficulty is that available options and eligibility vary by transaction, provider, and current foreign-exchange rules.",
+    ],
+    sections: [
+      {
+        heading: "The issue is access, not zero cross-border payments",
+        paragraphs: [
+          "Sending money abroad for a subscription is different from receiving a freelance invoice, paying for an approved business service, or getting a family remittance. Each can involve different providers, documentation, settlement steps, and regulatory requirements. A service that works for one purpose may not support another.",
+          "Nepal Rastra Bank publishes foreign-exchange circulars and lists entities licensed for foreign-exchange transactions. That means there are formal channels, but it does not mean every international app or payment method is available to every person or business.",
+        ],
+      },
+      {
+        heading: "Why cross-border payments are regulated",
+        paragraphs: [
+          "International transfers involve converting or settling money across currencies and financial institutions. Regulators need visibility into those flows to manage foreign-exchange risks and help ensure that transactions use authorized channels.",
+          "Controls also support safeguards against fraud, money laundering, and misuse of payment services. A reliable framework should make it clear which providers are responsible, what records are needed, how a payment can be traced, and where a customer can ask for help.",
+        ],
+      },
+      {
+        heading: "Why clearer rules matter to people and businesses",
+        paragraphs: [
+          "When requirements are hard to understand, a student may struggle to pay for a legitimate online service, a freelancer may be unsure how to receive and document client income, and a small company may have trouble paying for software or cloud tools. The uncertainty can add delays and costs even when the underlying activity is legitimate.",
+          "Predictable, well-explained rules could help Nepali workers and businesses participate in global digital markets while encouraging payments to flow through traceable, supervised services instead of informal workarounds.",
+        ],
+      },
+      {
+        heading: "What a balanced framework could provide",
+        paragraphs: [
+          "Rules could distinguish personal purchases, education, business imports, and income earned from exports, then explain the process and documents for each. Risk-based limits and stronger checks for higher-value or unusual activity can protect the financial system without treating every small digital payment as the same risk.",
+          "Licensed providers should disclose exchange rates, fees, settlement times, refund steps, and dispute options before a customer confirms a transaction. The rules should also identify who handles complaints and what happens when a transfer is delayed, reversed, or sent to the wrong recipient.",
+          "For businesses and freelancers, clear guidance on receiving and recording foreign income is as important as rules for sending money out. Public instructions in plain Nepali and English, updated when NRB circulars change, would make compliance easier to follow.",
+        ],
+      },
+      {
+        heading: "Regulation should enable safe access, not remove safeguards",
+        paragraphs: [
+          "This is not an argument for unrestricted foreign-currency movement. Weak controls can expose customers to scams, make transactions harder to investigate, and create risks for the country's foreign-exchange management. The goal should be a practical path for legitimate payments, with proportionate checks and clear accountability.",
+          "The policy gap is not that Nepal has no rules at all. It is that people need current, easy-to-understand guidance about which international payment routes are allowed for their specific purpose and which licensed providers can support them.",
+        ],
+      },
+    ],
+    references: [
+      { label: "Nepal Rastra Bank Foreign Exchange Management Department: circulars and licensed entities", url: "https://www.nrb.org.np/fxm/" },
+      { label: "Nepal Rastra Bank Payment Systems Department", url: "https://www.nrb.org.np/psd/" },
+      { label: "Nepal Rastra Bank foreign exchange rates", url: "https://www.nrb.org.np/forex/" },
+    ],
+    related: [
+      { label: "Digital payments in Nepal: QR, wallets and trust", url: "/blog/nepal-digital-payments-2026-qr-wallets" },
+      { label: "Nepal fintech innovation: trust before features", url: "/blog/nepal-fintech-innovation-2026" },
+    ],
+  },
+  {
     date: "2026-11-19",
     label: "19 Nov",
     slug: "gta-6-launch-day-confirmed-details",
     title: "GTA 6 Launch Day: Release Date, Platforms and Confirmed Details",
     metaTitle: "GTA 6 Release Date and Confirmed Details",
-    image: "/img/gta-6-launch-day.jpg",
+    image: "/blog/gta-6-launch-day.jpg",
     imageAlt: "Original illustration of a neon city, road and car for a GTA VI launch-day explainer",
     topics: ["GTA 6", "Grand Theft Auto VI", "Rockstar Games", "video games"],
     body: [
@@ -244,7 +376,7 @@ export const posts: BlogPost[] = [
     slug: "anthropic-ipo-what-it-means-for-ai",
     title: "Anthropic IPO 2026: What a Record AI Listing Signals",
     metaTitle: "Anthropic IPO 2026: AI Market Context",
-    image: "/img/anthropic-ipo-ai-markets.png",
+    image: "/blog/anthropic-ipo-ai-markets.png",
     imageAlt: "Original illustration of an AI network and rising market chart for an Anthropic IPO explainer",
     topics: ["Anthropic IPO", "artificial intelligence", "AI business", "technology"],
     body: [
@@ -295,7 +427,7 @@ export const posts: BlogPost[] = [
     slug: "blockchain-in-nepal-beyond-crypto",
     title: "Blockchain in Nepal: Use Cases Beyond Cryptocurrency",
     metaTitle: "Blockchain in Nepal: Uses, Risks and Rules",
-    image: "/img/blockchain-nepal-use-cases.png",
+    image: "/blog/blockchain-nepal-use-cases.png",
     imageAlt: "Original illustration of connected ledger blocks against a Himalayan landscape",
     topics: ["blockchain in Nepal", "cryptocurrency", "distributed ledger", "technology"],
     body: [
@@ -336,6 +468,7 @@ export const posts: BlogPost[] = [
       { label: "Ethereum developer documentation", url: "https://ethereum.org/en/developers/docs/" },
     ],
     related: [
+      { label: "Crypto in Nepal: why it is illegal and what regulation could change", url: "/blog/crypto-regulation-in-nepal" },
       { label: "Learning Ethereum, Sui and Solana as a developer from Nepal", url: "/blog/learning-ethereum-sui-solana-from-nepal" },
       { label: "The future of blockchain beyond cryptocurrency", url: "/blog/future-of-blockchain-beyond-cryptocurrency" },
     ],
@@ -346,7 +479,7 @@ export const posts: BlogPost[] = [
     slug: "nepal-digital-payments-2026-qr-wallets",
     title: "Nepal's Digital Payments in 2026: QR, Wallets and Trust",
     metaTitle: "Digital Payments in Nepal: QR, Wallets and Trust",
-    image: "/img/nepal-digital-payments-2026.png",
+    image: "/blog/nepal-digital-payments-2026.png",
     imageAlt: "Original illustration of a smartphone scanning a QR code for a digital payment",
     topics: ["digital payments Nepal", "QR payments", "mobile wallets", "fintech"],
     body: [
@@ -387,6 +520,7 @@ export const posts: BlogPost[] = [
       { label: "Payment Systems Indicators of 2083 Bhadra", url: "https://www.nrb.org.np/contents/uploads/2026/10/PS-Bhadra-2083_.pdf" },
     ],
     related: [
+      { label: "International payments in Nepal: rules and access", url: "/blog/international-payments-in-nepal" },
       { label: "Building a SaaS as a developer in Nepal", url: "/blog/building-a-saas-as-a-developer-in-nepal" },
       { label: "Building trusted fintech in Nepal", url: "/blog/nepal-fintech-innovation-2026" },
     ],
@@ -397,7 +531,7 @@ export const posts: BlogPost[] = [
     slug: "nepal-ai-tourism-digital-resilience",
     title: "AI and Digital Tourism in Nepal: Useful Tools, Real Safety",
     metaTitle: "AI and Digital Tourism in Nepal",
-    image: "/img/nepal-ai-tourism-2026.png",
+    image: "/blog/nepal-ai-tourism-2026.png",
     imageAlt: "Original illustration of a visitor using a digital guide among Himalayan peaks",
     topics: ["AI tourism Nepal", "digital tourism", "tourism safety", "artificial intelligence"],
     body: [
@@ -447,7 +581,7 @@ export const posts: BlogPost[] = [
     slug: "nepal-wellness-year-2027-tourism",
     title: "Nepal Wellness Year 2027: Turning a Campaign Into Better Travel",
     metaTitle: "Nepal Wellness Year 2027: Tourism Guide",
-    image: "/img/nepal-wellness-tourism-2027.png",
+    image: "/blog/nepal-wellness-tourism-2027.png",
     imageAlt: "Original illustration of a sunrise over the Himalayas and a person practicing meditation",
     topics: ["Nepal Wellness Year 2027", "Nepal tourism", "sustainable tourism", "wellness travel"],
     body: [
@@ -497,7 +631,7 @@ export const posts: BlogPost[] = [
     slug: "pokhara-dubai-direct-flight-nepal",
     title: "Pokhara to Dubai: What a Direct Flight Could Change",
     metaTitle: "Pokhara to Dubai Direct Flight: Nepal Travel",
-    image: "/img/pokhara-dubai-direct-flight.png",
+    image: "/blog/pokhara-dubai-direct-flight.png",
     imageAlt: "Original illustration of a flight route linking Himalayan peaks with a modern city skyline",
     topics: ["Pokhara Dubai flight", "Nepal tourism", "air connectivity", "Pokhara"],
     body: [
@@ -547,7 +681,7 @@ export const posts: BlogPost[] = [
     slug: "nepal-hydropower-digital-grid",
     title: "Nepal's Hydropower Story Needs a Smarter Grid",
     metaTitle: "Nepal Hydropower Exports and the Digital Grid",
-    image: "/img/nepal-hydropower-digital-grid.png",
+    image: "/blog/nepal-hydropower-digital-grid.png",
     imageAlt: "Original illustration of a Himalayan hydropower dam connected to a data and transmission network",
     topics: ["Nepal hydropower", "electricity exports", "energy data", "digital infrastructure"],
     body: [
@@ -597,7 +731,7 @@ export const posts: BlogPost[] = [
     slug: "nepal-fintech-innovation-2026",
     title: "Nepal Fintech Innovation in 2026: Build Trust Before Features",
     metaTitle: "Nepal Fintech Innovation: Trust Before Features",
-    image: "/img/nepal-fintech-innovation-2026.png",
+    image: "/blog/nepal-fintech-innovation-2026.png",
     imageAlt: "Original illustration of a mobile finance interface connected to a secure fintech network",
     topics: ["Nepal fintech", "fintech innovation", "digital finance", "financial technology"],
     body: [
@@ -643,7 +777,7 @@ export const posts: BlogPost[] = [
       { label: "Building a SaaS as a developer in Nepal", url: "/blog/building-a-saas-as-a-developer-in-nepal" },
     ],
   },
-  { date: "2026-11-16", label: "16 Nov", slug: "learning-ethereum-sui-solana-from-nepal", title: "Learning Ethereum, Sui and Solana as a developer from Nepal", metaTitle: "Learning Ethereum, Sui & Solana in Nepal", image: "/img/blockchain-future.png", imageAlt: "Original illustration of connected blocks in a distributed ledger", topics: ["blockchain", "Ethereum", "Sui", "Solana", "Nepal"], body: [
+  { date: "2026-11-16", label: "16 Nov", slug: "learning-ethereum-sui-solana-from-nepal", title: "Learning Ethereum, Sui and Solana as a developer from Nepal", metaTitle: "Learning Ethereum, Sui & Solana in Nepal", image: "/blog/blockchain-future.png", imageAlt: "Original illustration of connected blocks in a distributed ledger", topics: ["blockchain", "Ethereum", "Sui", "Solana", "Nepal"], body: [
     "I am learning about Ethereum, Sui, and Solana as part of my wider interest in software development. This is a learning journey, not a claim of professional blockchain experience or a list of completed deployments. I want to understand what each ecosystem is designed to do before deciding whether a blockchain is the right tool for a particular problem.",
   ], sections: [
     { heading: "Start with the fundamentals", paragraphs: [
@@ -671,7 +805,7 @@ export const posts: BlogPost[] = [
     { label: "View projects by Santosh Poudel", url: "/projects" },
     { label: "Santosh Poudel on GitHub", url: LINKS.github },
   ] },
-  { date: "2026-11-16", label: "16 Nov", slug: "how-verifiai-approaches-ai-content-detection", title: "How VerifiAI approaches AI-generated content detection", metaTitle: "How VerifiAI Approaches AI Content Detection", image: "/img/content-provenance.svg", imageAlt: "Original illustration showing a media file with a verifiable provenance trail", topics: ["VerifiAI", "AI detection", "content authenticity"], body: [
+  { date: "2026-11-16", label: "16 Nov", slug: "how-verifiai-approaches-ai-content-detection", title: "How VerifiAI approaches AI-generated content detection", metaTitle: "How VerifiAI Approaches AI Content Detection", image: "/blog/content-provenance.svg", imageAlt: "Original illustration showing a media file with a verifiable provenance trail", topics: ["VerifiAI", "AI detection", "content authenticity"], body: [
     "VerifiAI is a project I founded to explore tools for assessing AI-generated and manipulated digital content. Its public project description focuses on source review and provenance context. This article describes that stated approach; it does not claim a particular model, dataset, scoring method, or detector accuracy that has not been published.",
   ], sections: [
     { heading: "Treat detection as one signal, not a verdict", paragraphs: [
@@ -695,7 +829,7 @@ export const posts: BlogPost[] = [
     { label: "AI, blockchain and content provenance", url: "/blog/ai-blockchain-and-digital-content-provenance" },
     { label: "How to check if text or an image is AI-generated", url: "/blog/how-to-check-if-text-or-image-is-ai-generated" },
   ] },
-  { date: "2026-11-16", label: "16 Nov", slug: "building-a-saas-as-a-developer-in-nepal", title: "Building a SaaS as a developer in Nepal", image: "/img/santosh-poudel-web-developer-nepal.jpg", imageAlt: "Santosh Poudel, full-stack and AI developer from Nepal", topics: ["SaaS", "web development", "Nepal"], body: [
+  { date: "2026-11-16", label: "16 Nov", slug: "building-a-saas-as-a-developer-in-nepal", title: "Building a SaaS as a developer in Nepal", image: "/blog/santosh-poudel.jpg", imageAlt: "Santosh Poudel, full-stack and AI developer from Nepal", topics: ["SaaS", "web development", "Nepal"], body: [
     "Building a SaaS product means more than putting a website online. It means shaping a useful service around a real problem, making its main workflow understandable, and continuing to improve it as the product grows. As a developer from Nepal who builds complete SaaS products, I think about those fundamentals before choosing features or adding complexity.",
   ], sections: [
     { heading: "Start with the problem and the person using the product", paragraphs: [
@@ -724,7 +858,7 @@ export const posts: BlogPost[] = [
     { label: "Santosh Poudel on GitHub", url: LINKS.github },
     { label: "Santosh Poudel on YouTube", url: LINKS.youtube },
   ] },
-  { date: "2026-10-07", label: "7 Oct", slug: "future-of-artificial-intelligence", title: "The future of AI: useful assistants, better tools and new responsibilities", metaTitle: "The Future of AI: Useful Tools", image: "/img/ai-future.png", imageAlt: "Original illustration of a human working with an artificial intelligence assistant", topics: ["AI", "technology"], body: [
+  { date: "2026-10-07", label: "7 Oct", slug: "future-of-artificial-intelligence", title: "The future of AI: useful assistants, better tools and new responsibilities", metaTitle: "The Future of AI: Useful Tools", image: "/blog/ai-future.png", imageAlt: "Original illustration of a human working with an artificial intelligence assistant", topics: ["AI", "technology"], body: [
     "Artificial intelligence is moving from a novelty feature into everyday software. My view as a developer is that its most useful future is not about replacing every person, but helping people handle repetitive work, explore ideas and make better-informed decisions.",
   ], sections: [
     { heading: "AI will become part of ordinary workflows", paragraphs: [
@@ -766,7 +900,7 @@ export const posts: BlogPost[] = [
     { label: "How to check if text or an image is AI-generated", url: "/blog/how-to-check-if-text-or-image-is-ai-generated" },
     { label: "AI, blockchain and content provenance", url: "/blog/ai-blockchain-and-digital-content-provenance" },
   ] },
-  { date: "2026-10-07", label: "7 Oct", slug: "future-of-blockchain-beyond-cryptocurrency", title: "The future of blockchain: practical uses beyond cryptocurrency", metaTitle: "The Future of Blockchain: Practical Uses", image: "/img/blockchain-future.png", imageAlt: "Original illustration of connected blocks in a distributed ledger", topics: ["blockchain", "technology"], body: [
+  { date: "2026-10-07", label: "7 Oct", slug: "future-of-blockchain-beyond-cryptocurrency", title: "The future of blockchain: practical uses beyond cryptocurrency", metaTitle: "The Future of Blockchain: Practical Uses", image: "/blog/blockchain-future.png", imageAlt: "Original illustration of connected blocks in a distributed ledger", topics: ["blockchain", "technology"], body: [
     "Blockchain is often discussed through cryptocurrency prices, but the underlying idea is a shared ledger that multiple participants can verify. Its future depends on whether that shared record solves a real coordination problem better than a conventional database.",
   ], sections: [
     { heading: "Where a shared ledger may help", paragraphs: [
@@ -807,7 +941,7 @@ export const posts: BlogPost[] = [
     { label: "AI, blockchain and content provenance", url: "/blog/ai-blockchain-and-digital-content-provenance" },
     { label: "The future of AI", url: "/blog/future-of-artificial-intelligence" },
   ] },
-  { date: "2026-10-07", label: "7 Oct", slug: "ai-blockchain-and-digital-content-provenance", title: "AI, blockchain and content provenance: what can actually be verified?", metaTitle: "AI, Blockchain & Content Provenance", image: "/img/content-provenance.png", imageAlt: "Original illustration showing a media file with a verifiable provenance trail", topics: ["AI", "blockchain", "VerifiAI"], body: [
+  { date: "2026-10-07", label: "7 Oct", slug: "ai-blockchain-and-digital-content-provenance", title: "AI, blockchain and content provenance: what can actually be verified?", metaTitle: "AI, Blockchain & Content Provenance", image: "/blog/content-provenance.png", imageAlt: "Original illustration showing a media file with a verifiable provenance trail", topics: ["AI", "blockchain", "VerifiAI"], body: [
     "As AI-generated images and text become easier to make, people need better ways to understand where digital content came from. AI detection and blockchain are often proposed as solutions, but neither one alone proves who created a file or whether its claims are true.",
   ], sections: [
     { heading: "Detection is not the same as provenance", paragraphs: [
@@ -854,7 +988,7 @@ export const posts: BlogPost[] = [
     { label: "What is VerifiAI and why I built it", url: "/blog/what-is-verifiai" },
     { label: "The future of blockchain", url: "/blog/future-of-blockchain-beyond-cryptocurrency" },
   ] },
-  { date: "2026-10-01", label: "1 Oct", slug: "what-is-verifiai", title: "What is VerifiAI and why I built it", image: "/img/santosh-poudel-web-developer-nepal.jpg", imageAlt: "Santosh Poudel, computer engineer and developer from Nepal", topics: ["VerifiAI", "AI"], body: [
+  { date: "2026-10-01", label: "1 Oct", slug: "what-is-verifiai", title: "What is VerifiAI and why I built it", image: "/blog/santosh-poudel.jpg", imageAlt: "Santosh Poudel, full-stack and AI developer from Nepal", topics: ["VerifiAI", "AI"], body: [
     "VerifiAI is a platform that helps people identify AI-generated content, detect manipulated media and verify digital trust. I built it for creators, educators, journalists and businesses who need a quick way to examine what they are reading or sharing."
   ], sections: [
     { heading: "The problem I wanted to explore", paragraphs: [
@@ -895,7 +1029,7 @@ export const posts: BlogPost[] = [
     { label: "How to check if text or an image is AI-generated", url: "/blog/how-to-check-if-text-or-image-is-ai-generated" },
     { label: "VerifiAI", url: LINKS.verifiai },
   ] },
-  { date: "2026-09-29", label: "29 Sep", slug: "how-to-check-if-text-or-image-is-ai-generated", title: "How to check if text or an image is AI-generated", metaTitle: "How to Check Text or Images for AI", image: "/img/santosh-poudel-close-up.jpg", imageAlt: "Close-up portrait of web developer Santosh Poudel", topics: ["AI", "VerifiAI"], body: [
+  { date: "2026-09-29", label: "29 Sep", slug: "how-to-check-if-text-or-image-is-ai-generated", title: "How to check if text or an image is AI-generated", metaTitle: "How to Check Text or Images for AI", image: "/blog/santosh-poudel-close-up.jpg", imageAlt: "Close-up portrait of web developer Santosh Poudel", topics: ["AI", "VerifiAI"], body: [
     "Look at the source first, then examine context and available provenance. A detector can be one signal, but its result is not proof of who created the content or whether it is true."
   ], sections: [
     { heading: "Start with the source and the claim", paragraphs: [
@@ -935,7 +1069,7 @@ export const posts: BlogPost[] = [
     { label: "AI, blockchain and content provenance", url: "/blog/ai-blockchain-and-digital-content-provenance" },
     { label: "What is VerifiAI and why I built it", url: "/blog/what-is-verifiai" },
   ] },
-  { date: "2026-09-27", label: "27 Sep", slug: "web-design-tips-for-beginners-in-nepal", title: "Web design tips for beginners in Nepal", image: "/img/santosh-poudel-close-up.png", imageAlt: "Portrait photo from Santosh Poudel's gallery", topics: ["web development", "Nepal"], body: [
+  { date: "2026-09-27", label: "27 Sep", slug: "web-design-tips-for-beginners-in-nepal", title: "Web design tips for beginners in Nepal", image: "/blog/santosh-poudel-close-up.png", imageAlt: "Stylized digital illustration of Santosh Poudel", topics: ["web development", "Nepal"], body: [
     "Start with a clear purpose, semantic HTML, and a layout that works on a phone. A fast, understandable site is more useful than a flashy interface that hides its content or makes basic tasks difficult."
   ], sections: [
     { heading: "Begin with a real user and a clear goal", paragraphs: [
@@ -974,7 +1108,7 @@ export const posts: BlogPost[] = [
     { label: "Starting with a computer engineering diploma", url: "/blog/starting-with-a-computer-engineering-diploma" },
     { label: "The future of AI", url: "/blog/future-of-artificial-intelligence" },
   ] },
-  { date: "2026-09-18", label: "18 Sep", slug: "why-ai-content-detection-matters", title: "Why AI content detection matters", image: "/img/santosh-poudel-ai-developer-verifiai-founder.jpg", imageAlt: "Santosh Poudel, AI developer and founder of VerifiAI", topics: ["AI", "VerifiAI"], body: [
+  { date: "2026-09-18", label: "18 Sep", slug: "why-ai-content-detection-matters", title: "Why AI content detection matters", image: "/blog/santosh-poudel-ai-developer-verifiai-founder.jpg", imageAlt: "Santosh Poudel, AI developer and founder of VerifiAI", topics: ["AI", "VerifiAI"], body: [
     "AI can generate essays, images and other media quickly. Readers, teachers and editors need ways to assess what they are looking at, but detection tools provide signals rather than definitive proof and should be combined with context and human judgement."
   ], sections: [
     { heading: "More content means more questions about origin", paragraphs: [
@@ -1014,7 +1148,7 @@ export const posts: BlogPost[] = [
     { label: "What is VerifiAI and why I built it", url: "/blog/what-is-verifiai" },
     { label: "AI, blockchain and content provenance", url: "/blog/ai-blockchain-and-digital-content-provenance" },
   ] },
-  { date: "2026-09-10", label: "10 Sep", slug: "starting-with-a-computer-engineering-diploma", title: "Starting with a computer engineering diploma", metaTitle: "Computer Engineering Diploma Journey", image: "/img/santosh-poudel-natural-light.jpg", imageAlt: "Santosh Poudel photographed in natural light", topics: ["computer engineering", "Nepal", "web development"], body: [
+  { date: "2026-09-10", label: "10 Sep", slug: "starting-with-a-computer-engineering-diploma", title: "Starting with a computer engineering diploma", metaTitle: "Computer Engineering Diploma Journey", image: "/blog/santosh-poudel-natural-light.jpg", imageAlt: "Santosh Poudel photographed in natural light", topics: ["computer engineering", "Nepal", "web development"], body: [
     "A computer engineering diploma can combine theory with practical work across programming, electronics, networks and databases. Building small projects alongside coursework helps connect those subjects and makes it easier to see how technical ideas become working systems."
   ], sections: [
     { heading: "Start with fundamentals and curiosity", paragraphs: [
@@ -1057,7 +1191,7 @@ export const posts: BlogPost[] = [
     { label: "Web design tips for beginners in Nepal", url: "/blog/web-design-tips-for-beginners-in-nepal" },
     { label: "What is VerifiAI and why I built it", url: "/blog/what-is-verifiai" },
   ] },
-  { date: "2026-10-29", label: "29 Oct", slug: "building-dexbotx-discord-bot", title: "Building DexBotX: a Discord bot for server automation", metaTitle: "Building DexBotX: Discord Automation", image: "/img/dexbotx-discord-automation.png", imageAlt: "Screenshot of the DexBotX Discord dashboard with welcome-message settings and a live preview", topics: ["DexBotX", "Discord", "automation", "web development"], body: [
+  { date: "2026-10-29", label: "29 Oct", slug: "building-dexbotx-discord-bot", title: "Building DexBotX: a Discord bot for server automation", metaTitle: "Building DexBotX: Discord Automation", image: "/blog/dexbotx-discord-automation.png", imageAlt: "Screenshot of the DexBotX Discord dashboard with welcome-message settings and a live preview", topics: ["DexBotX", "Discord", "automation", "web development"], body: [
     "DexBotX is a Discord bot project built around a practical idea: community teams should be able to handle common server tasks without juggling a separate tool for every job. It brings moderation, welcome flows, role automation, AI chat and creator notifications together with an admin dashboard.",
   ], sections: [
     { heading: "Start with the work community admins repeat", paragraphs: [
@@ -1126,18 +1260,10 @@ export const websiteLd = {
   name: "Santosh Poudel",
   alternateName: ["Santosh Poudel Portfolio", "Santosh Poudel Nepal", "santosh2.com.np", "सन्तोष पौडेल"],
   description: BIO_SHORT,
-  inLanguage: ["en", "ne"],
+  inLanguage: "en",
   keywords: SEO_KEYWORDS.join(", "),
   publisher: { "@id": `${SITE}/#person` },
   copyrightHolder: { "@id": `${SITE}/#person` },
-  potentialAction: {
-    "@type": "SearchAction",
-    target: {
-      "@type": "EntryPoint",
-      urlTemplate: `${SITE}/blog?q={search_term_string}`,
-    },
-    "query-input": "required name=search_term_string",
-  },
 };
 
 export const personLd = {
@@ -1153,8 +1279,10 @@ export const personLd = {
   image: [
     {
       "@type": "ImageObject",
-      url: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
-      contentUrl: `${SITE}/img/santosh-poudel-web-developer-nepal.jpg`,
+      url: `${SITE}/img/santosh-poudel.jpg`,
+      contentUrl: `${SITE}/img/santosh-poudel.jpg`,
+      width: 720,
+      height: 960,
       name: "Santosh Poudel — Full-Stack & AI Developer from Nepal",
       caption: "Santosh Poudel, full-stack web developer and AI developer from Nepal",
       creditText: "Santosh Poudel",
@@ -1164,6 +1292,8 @@ export const personLd = {
       "@type": "ImageObject",
       url: `${SITE}/img/santosh-poudel-portrait.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel-portrait.jpg`,
+      width: 720,
+      height: 960,
       name: "Portrait of Santosh Poudel",
       caption: "Portrait of Santosh Poudel, computer engineer and developer from Nepal",
       creditText: "Santosh Poudel",
@@ -1173,6 +1303,8 @@ export const personLd = {
       "@type": "ImageObject",
       url: `${SITE}/img/santosh-poudel-natural-light.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel-natural-light.jpg`,
+      width: 2628,
+      height: 2508,
       name: "Santosh Poudel in natural light",
       caption: "Santosh Poudel photographed in natural light in Nepal",
       creditText: "Santosh Poudel",
@@ -1182,6 +1314,8 @@ export const personLd = {
       "@type": "ImageObject",
       url: `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
+      width: 3024,
+      height: 4032,
       name: "Santosh Poudel — VerifiAI Founder",
       caption: "Santosh Poudel outdoors, AI developer and VerifiAI founder",
       creditText: "Santosh Poudel",
@@ -1191,6 +1325,8 @@ export const personLd = {
       "@type": "ImageObject",
       url: `${SITE}/img/santosh-poudel-developer.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel-developer.jpg`,
+      width: 3024,
+      height: 4032,
       name: "Santosh Poudel — Computer Engineering Developer",
       caption: "Santosh Poudel, computer engineering developer from Nepal",
       creditText: "Santosh Poudel",
