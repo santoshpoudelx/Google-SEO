@@ -1,20 +1,15 @@
 "use client";
-import dynamic from "next/dynamic";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-
-const Particles = dynamic(() => import("./Particles"), { ssr: false });
 
 export default function Hero() {
   const frame = useRef<HTMLElement>(null);
   const h1 = useRef<HTMLHeadingElement>(null);
   const [broken, setBroken] = useState(false);
-  const [particlesReady, setParticlesReady] = useState(false);
 
   useEffect(() => {
-    const particleFrame = requestAnimationFrame(() => setParticlesReady(true));
     if (matchMedia("(prefers-reduced-motion:reduce)").matches) {
-      return () => cancelAnimationFrame(particleFrame);
+      return;
     }
     const fr = frame.current!;
     const hs = h1.current!.querySelectorAll<HTMLElement>(".hero-line");
@@ -33,7 +28,6 @@ export default function Hero() {
     addEventListener("pointermove", move, { passive: true });
     addEventListener("scroll", onScroll, { passive: true });
     return () => {
-      cancelAnimationFrame(particleFrame);
       removeEventListener("pointermove", move);
       removeEventListener("scroll", onScroll);
     };
@@ -41,7 +35,6 @@ export default function Hero() {
 
   return (
     <section className="hero-section relative grid min-h-[65svh] content-end overflow-hidden px-[clamp(18px,4vw,48px)] pb-[7svh] md:min-h-svh">
-      {particlesReady && <Particles />}
       <figure ref={frame} className="frame absolute right-[clamp(18px,4vw,48px)] top-[13vh] z-[2] aspect-[3/4] w-[34vw] md:top-[16vh] md:w-[min(26vw,300px)]">
         {broken ? (
           <svg viewBox="0 0 120 160" role="img" aria-label="Abstract portrait placeholder">
@@ -62,7 +55,6 @@ export default function Hero() {
             onError={() => setBroken(true)}
           />
         )}
-        <span className="scan-line" aria-hidden="true" />
       </figure>
 
       <h1 ref={h1} className="relative -ml-[.04em] text-[clamp(3.6rem,15.5vw,14rem)] uppercase md:max-w-[68%] md:text-[clamp(3.6rem,12vw,12rem)]">

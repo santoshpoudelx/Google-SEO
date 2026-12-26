@@ -269,9 +269,6 @@
 .frame::before, .frame::after { content: ""; position: absolute; width: 26px; height: 26px; border: 2px solid var(--b); z-index: 3; }
 .frame::before { top: -8px; left: -8px; border-right: 0; border-bottom: 0; }
 .frame::after { bottom: -8px; right: -8px; border-left: 0; border-top: 0; }
-.frame .scan-line { position: absolute; left: 0; right: 0; height: 2px; background: var(--b); box-shadow: 0 0 14px var(--b); z-index: 3;
-  animation: scan 3.2s ease-in-out infinite alternate; }
-@keyframes scan { from { top: 4%; } to { top: 94%; } }
 
 /* reveal */
 .rv { opacity: 0; transform: translateY(50px) scale(.97); filter: blur(16px);

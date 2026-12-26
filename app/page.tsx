@@ -122,10 +122,10 @@ export default function Home() {
         {projects.map((p) => <ProjectRow key={p.title} {...p} />)}
       </Reveal>
 
-      <Reveal id="blog" className={S}>
-        <Scramble as="h2" className={LAB}>Blog</Scramble>
+      <section id="blog" className={S}>
+        <h2 className={LAB}>Blog</h2>
         {posts.map((p) => (
-          <details key={p.slug} className="group rv-c relative block border-b border-line py-[30px]">
+          <details key={p.slug} className="group relative block border-b border-line py-[30px]">
             <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] items-center gap-5 after:justify-self-end after:text-[1.8rem] after:transition-transform after:content-['+'] group-open:after:rotate-45 group-open:after:text-hot max-md:after:col-start-2 max-md:after:row-span-2 max-md:after:row-start-1 md:grid-cols-[90px_1fr_40px] [&::-webkit-details-marker]:hidden">
               <time className="col-start-1 text-mute md:col-auto" dateTime={p.date}>{p.label}</time>
               <h3 className="col-start-1 text-[clamp(1.5rem,3.4vw,2.8rem)] md:col-auto">{p.title}</h3>
@@ -136,7 +136,7 @@ export default function Home() {
             </div>
           </details>
         ))}
-      </Reveal>
+      </section>
 
       <Reveal id="find" className={`${S} pb-[60px]!`}>
         <Scramble as="h2" className={LAB}>Contact</Scramble>

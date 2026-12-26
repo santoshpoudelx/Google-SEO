@@ -7,7 +7,6 @@ export default function ThemeToggle() {
     const next = current === "dark" ? "light" : "dark";
     root.dataset.theme = next;
     try { localStorage.setItem("theme", next); } catch {}
-    dispatchEvent(new Event("resize")); // lets the particle canvas pick up the new color
   };
   return (
     <button onClick={toggle} aria-label="Toggle light and dark theme"
