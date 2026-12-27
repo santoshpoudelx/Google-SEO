@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: project.title,
     description,
+    keywords: Array.from(new Set(["Santosh Poudel", project.title, ...project.tech])),
     alternates: { canonical: `/projects/${project.slug}` },
     openGraph: {
       type: "website",
@@ -57,16 +58,18 @@ export default async function ProjectDetailPage({ params }: Params) {
     operatingSystem: project.slug === "dexbotx" ? "Web, Discord" : "Web",
     url: project.url,
     mainEntityOfPage: `${SITE}/projects/${project.slug}`,
+    isPartOf: { "@id": `${SITE}/#website` },
     image: `${SITE}${project.image}`,
     dateModified: project.modified,
     author: { "@id": `${SITE}/#person` },
     creator: { "@id": `${SITE}/#person` },
-    keywords: project.tech,
+    keywords: Array.from(new Set([...project.tech, "Santosh Poudel"])),
     featureList: project.highlights,
   };
   const projectFaqLd = project.faqs && {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": `${SITE}/projects/${project.slug}#faq`,
     mainEntity: project.faqs.map((faq) => ({
       "@type": "Question",
       name: faq.question,
@@ -87,6 +90,7 @@ export default async function ProjectDetailPage({ params }: Params) {
           <div className={`relative mx-auto w-full overflow-hidden rounded-lg border border-line bg-white/2 ${isVerifiAI ? "aspect-[3/4] max-w-md md:max-w-xs" : "aspect-[1885/1078] md:max-w-lg"}`}>
             <Image
               src={project.image}
+              overrideSrc={project.image}
               alt={project.alt}
               fill
               sizes={isVerifiAI ? "(max-width: 767px) 90vw, 320px" : "(max-width: 767px) 90vw, 512px"}

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import PageShell from "@/components/PageShell";
 import SessionRecommendations from "@/components/SessionRecommendations";
-import { BLOG_CONTENT_LAST_MODIFIED, personLd, posts, SITE } from "@/lib/data";
+import { BLOG_CONTENT_LAST_MODIFIED, personLd, posts, SEO_KEYWORDS, SITE } from "@/lib/data";
 import { buildGraphJsonLd, fitMetaDescription, serializeJsonLd } from "@/lib/seo";
 
 const pageTitle = "AI, Web Development & VerifiAI Articles";
@@ -12,6 +12,7 @@ const description = fitMetaDescription("Read articles by Santosh Poudel, AI and 
 export const metadata: Metadata = {
   title: pageTitle,
   description,
+  keywords: SEO_KEYWORDS,
   alternates: {
     canonical: "/blog",
     types: { "application/rss+xml": `${SITE}/rss.xml` },
@@ -69,6 +70,7 @@ export default function Blog() {
               <a href={`/blog/${p.slug}`} className={`block ${isDexBotx ? "aspect-[1885/1078]" : "aspect-[4/3]"} overflow-hidden rounded-lg`} aria-label={`Read ${p.title}`}>
                 <Image
                   src={p.image}
+                  overrideSrc={p.image}
                   alt={p.imageAlt}
                   width={isDexBotx ? 1885 : 600}
                   height={isDexBotx ? 1078 : 450}

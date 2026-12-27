@@ -5,7 +5,8 @@ import DeferredEffects from "@/components/DeferredEffects";
 import Header from "@/components/Header";
 import ServiceWorker from "@/components/ServiceWorker";
 import PageTransition from "@/components/PageTransition";
-import { SITE, LINKS, SEO_KEYWORDS, social } from "@/lib/data";
+import SocialMarquee from "@/components/SocialMarquee";
+import { SITE, LINKS, SEO_KEYWORDS } from "@/lib/data";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -78,6 +79,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="shortcut icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+        <link rel="describedby" href="/llms.txt" type="text/markdown" />
         <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}" }} />
         <link rel="me" href={LINKS.github} />
         <link rel="me" href={LINKS.youtube} />
@@ -104,22 +106,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </aside>
         <PageTransition>{children}</PageTransition>
         <footer className="flex flex-col gap-6 px-[clamp(18px,4vw,48px)] pb-[70px] pt-[30px] text-[.9rem] text-mute">
-          <div className="mq overflow-hidden whitespace-nowrap border-y border-line py-[18px]" aria-label="Social profiles">
-            <nav className="mq-track" aria-label="Social profile links">
-              {[...social, ...social].map((item, index) => {
-                const duplicate = index >= social.length;
-                return (
-                  <a key={`${item.label}-${index}`} className="mq-link"
-                    href={item.href} target="_blank" rel="me noopener noreferrer"
-                    aria-hidden={duplicate || undefined} tabIndex={duplicate ? -1 : undefined}>
-                    {[...item.label].map((character, characterIndex) => (
-                      <span key={characterIndex}>{character}</span>
-                    ))}
-                  </a>
-                );
-              })}
-            </nav>
-          </div>
+          <SocialMarquee />
           <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-5 gap-y-2">
             <a href="/" className="hover:text-hot">Home</a>
             <a href="/about" className="hover:text-hot">About</a>

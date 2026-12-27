@@ -5,7 +5,7 @@ import Gallery from "@/components/Gallery";
 import ProjectRow from "@/components/ProjectRow";
 import Reveal from "@/components/Reveal";
 import Scramble from "@/components/Scramble";
-import { BIG, LAB, SITE, LINKS, S, CONTACT_EMAIL, LINK, SEO_KEYWORDS, faq, posts, projects, social, websiteLd, personLd, verifiaiOrganizationLd, verifiaiAppLd, dexbotxAppLd, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
+import { BIG, LAB, SITE, LINKS, S, CONTACT_EMAIL, LINK, SEO_KEYWORDS, faq, posts, projects, social, websiteLd, personLd, verifiaiOrganizationLd, verifiaiAppLd, dexbotxAppLd, santoshImageGalleryLd, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
 import { buildGraphJsonLd, serializeJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -43,7 +43,7 @@ export default function Home() {
     url: SITE,
     name: "Santosh Poudel",
     mainEntity: { "@id": `${SITE}/#person` },
-    primaryImageOfPage: `${SITE}/img/santosh-poudel.jpg`,
+    primaryImageOfPage: { "@id": `${SITE}/img/santosh-poudel.jpg` },
     dateModified: SEO_CONTENT_LAST_MODIFIED,
   };
   const faqLd = {
@@ -70,6 +70,7 @@ export default function Home() {
     verifiaiOrganizationLd,
     verifiaiAppLd,
     dexbotxAppLd,
+    santoshImageGalleryLd,
     profileLd,
     breadcrumbLd,
     faqLd,
@@ -112,10 +113,10 @@ export default function Home() {
         </div>
       </Reveal>
 
-      <Reveal id="gallery" className={S}>
+      <section id="gallery" className={S}>
         <Scramble as="h2" className={LAB}>Gallery</Scramble>
         <Gallery />
-      </Reveal>
+      </section>
 
       <Reveal id="work" className={S}>
         <Scramble as="h2" className={LAB}>Projects</Scramble>

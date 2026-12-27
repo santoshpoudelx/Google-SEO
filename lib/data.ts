@@ -48,17 +48,17 @@ export const nav = [
 ];
 
 export const gallery = [
-  { src: "/img/santosh-poudel-portrait.jpg", alt: "Portrait of Santosh Poudel, computer engineer from Nepal", cap: "Portrait" },
-  { src: "/img/santosh-poudel-natural-light.jpg", alt: "Santosh Poudel photographed in natural light", cap: "Natural light" },
-  { src: "/img/santosh-poudel.jpg", alt: "Santosh Poudel, full-stack and AI developer from Nepal", cap: "Close-up" },
+  { src: "/img/santosh-poudel-portrait.jpg", alt: "Santosh Poudel — Portrait of computer engineer and web developer from Nepal", cap: "Santosh Poudel — Computer engineer and full-stack web developer from Nepal" },
+  { src: "/img/santosh-poudel-natural-light.jpg", alt: "Santosh Poudel — Natural light portrait of AI and Next.js developer in Kathmandu, Nepal", cap: "Santosh Poudel — AI and Next.js developer in Kathmandu, Nepal" },
+  { src: "/img/santosh-poudel.jpg", alt: "Santosh Poudel — Full-stack and AI developer from Nepal, founder of VerifiAI and DexBotX", cap: "Santosh Poudel — Full-stack and AI developer, VerifiAI founder and DexBotX creator" },
 ];
 
 export const profileGallery = [
   ...gallery,
-  { src: "/img/santosh-poudel-developer.jpg", alt: "Santosh Poudel in a computer engineering college uniform", cap: "Engineering student" },
-  { src: "/img/santosh-poudel-ai-developer-verifiai-founder.jpg", alt: "Santosh Poudel outdoors, AI developer and VerifiAI founder", cap: "VerifiAI founder" },
-  { src: "/img/santosh-poudel-close-up.png", alt: "Stylized digital illustration of Santosh Poudel", cap: "Illustrated portrait" },
-  { src: "/img/santosh-poudel-og.jpg", alt: "Santosh Poudel, full-stack and AI developer from Nepal", cap: "Open Graph image" },
+  { src: "/img/santosh-poudel-developer.jpg", alt: "Santosh Poudel — Computer engineering diploma holder and software developer from Nepal", cap: "Santosh Poudel — Computer engineering developer from Nepal" },
+  { src: "/img/santosh-poudel-ai-developer-verifiai-founder.jpg", alt: "Santosh Poudel — AI developer and founder of VerifiAI photographed outdoors in Nepal", cap: "Santosh Poudel — AI developer and VerifiAI founder" },
+  { src: "/img/santosh-poudel-close-up.png", alt: "Santosh Poudel — Digital illustration portrait of full-stack developer from Nepal", cap: "Santosh Poudel — Illustrated portrait" },
+  { src: "/img/santosh-poudel-og.jpg", alt: "Santosh Poudel — Official portfolio photo, full-stack and AI developer from Nepal", cap: "Santosh Poudel — Official portfolio profile photo" },
 ];
 
 export const projects = [
@@ -829,7 +829,7 @@ export const posts: BlogPost[] = [
     { label: "AI, blockchain and content provenance", url: "/blog/ai-blockchain-and-digital-content-provenance" },
     { label: "How to check if text or an image is AI-generated", url: "/blog/how-to-check-if-text-or-image-is-ai-generated" },
   ] },
-  { date: "2026-11-16", label: "16 Nov", slug: "building-a-saas-as-a-developer-in-nepal", title: "Building a SaaS as a developer in Nepal", image: "/blog/santosh-poudel.jpg", imageAlt: "Santosh Poudel, full-stack and AI developer from Nepal", topics: ["SaaS", "web development", "Nepal"], body: [
+  { date: "2026-11-16", label: "16 Nov", slug: "building-a-saas-as-a-developer-in-nepal", title: "Building a SaaS as a developer in Nepal", image: "/img/santosh-poudel.jpg", imageAlt: "Santosh Poudel, full-stack and AI developer from Nepal", topics: ["SaaS", "web development", "Nepal"], body: [
     "Building a SaaS product means more than putting a website online. It means shaping a useful service around a real problem, making its main workflow understandable, and continuing to improve it as the product grows. As a developer from Nepal who builds complete SaaS products, I think about those fundamentals before choosing features or adding complexity.",
   ], sections: [
     { heading: "Start with the problem and the person using the product", paragraphs: [
@@ -988,7 +988,7 @@ export const posts: BlogPost[] = [
     { label: "What is VerifiAI and why I built it", url: "/blog/what-is-verifiai" },
     { label: "The future of blockchain", url: "/blog/future-of-blockchain-beyond-cryptocurrency" },
   ] },
-  { date: "2026-10-01", label: "1 Oct", slug: "what-is-verifiai", title: "What is VerifiAI and why I built it", image: "/blog/santosh-poudel.jpg", imageAlt: "Santosh Poudel, full-stack and AI developer from Nepal", topics: ["VerifiAI", "AI"], body: [
+  { date: "2026-10-01", label: "1 Oct", slug: "what-is-verifiai", title: "What is VerifiAI and why I built it", image: "/img/santosh-poudel.jpg", imageAlt: "Santosh Poudel, full-stack and AI developer from Nepal", topics: ["VerifiAI", "AI"], body: [
     "VerifiAI is a platform that helps people identify AI-generated content, detect manipulated media and verify digital trust. I built it for creators, educators, journalists and businesses who need a quick way to examine what they are reading or sharing."
   ], sections: [
     { heading: "The problem I wanted to explore", paragraphs: [
@@ -1069,7 +1069,7 @@ export const posts: BlogPost[] = [
     { label: "AI, blockchain and content provenance", url: "/blog/ai-blockchain-and-digital-content-provenance" },
     { label: "What is VerifiAI and why I built it", url: "/blog/what-is-verifiai" },
   ] },
-  { date: "2026-09-27", label: "27 Sep", slug: "web-design-tips-for-beginners-in-nepal", title: "Web design tips for beginners in Nepal", image: "/blog/santosh-poudel-close-up.png", imageAlt: "Stylized digital illustration of Santosh Poudel", topics: ["web development", "Nepal"], body: [
+  { date: "2026-09-27", label: "27 Sep", slug: "web-design-tips-for-beginners-in-nepal", title: "Web design tips for beginners in Nepal", image: "/img/santosh-poudel-close-up.png", imageAlt: "Stylized digital illustration of Santosh Poudel", topics: ["web development", "Nepal"], body: [
     "Start with a clear purpose, semantic HTML, and a layout that works on a phone. A fast, understandable site is more useful than a flashy interface that hides its content or makes basic tasks difficult."
   ], sections: [
     { heading: "Begin with a real user and a clear goal", paragraphs: [
@@ -1108,7 +1108,7 @@ export const posts: BlogPost[] = [
     { label: "Starting with a computer engineering diploma", url: "/blog/starting-with-a-computer-engineering-diploma" },
     { label: "The future of AI", url: "/blog/future-of-artificial-intelligence" },
   ] },
-  { date: "2026-09-18", label: "18 Sep", slug: "why-ai-content-detection-matters", title: "Why AI content detection matters", image: "/blog/santosh-poudel-ai-developer-verifiai-founder.jpg", imageAlt: "Santosh Poudel, AI developer and founder of VerifiAI", topics: ["AI", "VerifiAI"], body: [
+  { date: "2026-09-18", label: "18 Sep", slug: "why-ai-content-detection-matters", title: "Why AI content detection matters", image: "/img/santosh-poudel-ai-developer-verifiai-founder.jpg", imageAlt: "Santosh Poudel, AI developer and founder of VerifiAI", topics: ["AI", "VerifiAI"], body: [
     "AI can generate essays, images and other media quickly. Readers, teachers and editors need ways to assess what they are looking at, but detection tools provide signals rather than definitive proof and should be combined with context and human judgement."
   ], sections: [
     { heading: "More content means more questions about origin", paragraphs: [
@@ -1148,7 +1148,7 @@ export const posts: BlogPost[] = [
     { label: "What is VerifiAI and why I built it", url: "/blog/what-is-verifiai" },
     { label: "AI, blockchain and content provenance", url: "/blog/ai-blockchain-and-digital-content-provenance" },
   ] },
-  { date: "2026-09-10", label: "10 Sep", slug: "starting-with-a-computer-engineering-diploma", title: "Starting with a computer engineering diploma", metaTitle: "Computer Engineering Diploma Journey", image: "/blog/santosh-poudel-natural-light.jpg", imageAlt: "Santosh Poudel photographed in natural light", topics: ["computer engineering", "Nepal", "web development"], body: [
+  { date: "2026-09-10", label: "10 Sep", slug: "starting-with-a-computer-engineering-diploma", title: "Starting with a computer engineering diploma", metaTitle: "Computer Engineering Diploma Journey", image: "/img/santosh-poudel-natural-light.jpg", imageAlt: "Santosh Poudel photographed in natural light", topics: ["computer engineering", "Nepal", "web development"], body: [
     "A computer engineering diploma can combine theory with practical work across programming, electronics, networks and databases. Building small projects alongside coursework helps connect those subjects and makes it easier to see how technical ideas become working systems."
   ], sections: [
     { heading: "Start with fundamentals and curiosity", paragraphs: [
@@ -1191,7 +1191,7 @@ export const posts: BlogPost[] = [
     { label: "Web design tips for beginners in Nepal", url: "/blog/web-design-tips-for-beginners-in-nepal" },
     { label: "What is VerifiAI and why I built it", url: "/blog/what-is-verifiai" },
   ] },
-  { date: "2026-10-29", label: "29 Oct", slug: "building-dexbotx-discord-bot", title: "Building DexBotX: a Discord bot for server automation", metaTitle: "Building DexBotX: Discord Automation", image: "/blog/dexbotx-discord-automation.png", imageAlt: "Screenshot of the DexBotX Discord dashboard with welcome-message settings and a live preview", topics: ["DexBotX", "Discord", "automation", "web development"], body: [
+  { date: "2026-10-29", label: "29 Oct", slug: "building-dexbotx-discord-bot", title: "Building DexBotX: a Discord bot for server automation", metaTitle: "Building DexBotX: Discord Automation", image: "/img/dexbotx-discord-automation.png", imageAlt: "Screenshot of the DexBotX Discord dashboard with welcome-message settings and a live preview", topics: ["DexBotX", "Discord", "automation", "web development"], body: [
     "DexBotX is a Discord bot project built around a practical idea: community teams should be able to handle common server tasks without juggling a separate tool for every job. It brings moderation, welcome flows, role automation, AI chat and creator notifications together with an admin dashboard.",
   ], sections: [
     { heading: "Start with the work community admins repeat", paragraphs: [
@@ -1279,58 +1279,121 @@ export const personLd = {
   image: [
     {
       "@type": "ImageObject",
+      "@id": `${SITE}/img/santosh-poudel.jpg`,
       url: `${SITE}/img/santosh-poudel.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel.jpg`,
       width: 720,
       height: 960,
       name: "Santosh Poudel — Full-Stack & AI Developer from Nepal",
-      caption: "Santosh Poudel, full-stack web developer and AI developer from Nepal",
+      caption: "Santosh Poudel, full-stack web developer and AI developer from Nepal, founder of VerifiAI and creator of DexBotX",
       creditText: "Santosh Poudel",
+      representativeOfPage: true,
       creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
     },
     {
       "@type": "ImageObject",
+      "@id": `${SITE}/img/santosh-poudel-portrait.jpg`,
       url: `${SITE}/img/santosh-poudel-portrait.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel-portrait.jpg`,
       width: 720,
       height: 960,
-      name: "Portrait of Santosh Poudel",
-      caption: "Portrait of Santosh Poudel, computer engineer and developer from Nepal",
+      name: "Santosh Poudel — Portrait",
+      caption: "Portrait of Santosh Poudel, computer engineer and developer from Kathmandu, Nepal",
       creditText: "Santosh Poudel",
       creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
     },
     {
       "@type": "ImageObject",
+      "@id": `${SITE}/img/santosh-poudel-natural-light.jpg`,
       url: `${SITE}/img/santosh-poudel-natural-light.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel-natural-light.jpg`,
       width: 2628,
       height: 2508,
-      name: "Santosh Poudel in natural light",
-      caption: "Santosh Poudel photographed in natural light in Nepal",
+      name: "Santosh Poudel — Natural Light Portrait",
+      caption: "Santosh Poudel photographed in natural light in Nepal, full-stack and AI developer",
       creditText: "Santosh Poudel",
       creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
     },
     {
       "@type": "ImageObject",
+      "@id": `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
       url: `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel-ai-developer-verifiai-founder.jpg`,
       width: 3024,
       height: 4032,
-      name: "Santosh Poudel — VerifiAI Founder",
-      caption: "Santosh Poudel outdoors, AI developer and VerifiAI founder",
+      name: "Santosh Poudel — AI Developer & VerifiAI Founder",
+      caption: "Santosh Poudel outdoors, AI developer and founder of VerifiAI in Nepal",
       creditText: "Santosh Poudel",
       creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
     },
     {
       "@type": "ImageObject",
+      "@id": `${SITE}/img/santosh-poudel-developer.jpg`,
       url: `${SITE}/img/santosh-poudel-developer.jpg`,
       contentUrl: `${SITE}/img/santosh-poudel-developer.jpg`,
       width: 3024,
       height: 4032,
       name: "Santosh Poudel — Computer Engineering Developer",
-      caption: "Santosh Poudel, computer engineering developer from Nepal",
+      caption: "Santosh Poudel, computer engineering diploma holder and software developer from Nepal",
       creditText: "Santosh Poudel",
       creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
+    },
+    {
+      "@type": "ImageObject",
+      "@id": `${SITE}/img/santosh-poudel-close-up.png`,
+      url: `${SITE}/img/santosh-poudel-close-up.png`,
+      contentUrl: `${SITE}/img/santosh-poudel-close-up.png`,
+      width: 1254,
+      height: 1254,
+      name: "Santosh Poudel — Illustrated Portrait",
+      caption: "Stylized digital illustration portrait of Santosh Poudel, developer from Nepal",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
+    },
+    {
+      "@type": "ImageObject",
+      "@id": `${SITE}/img/santosh-poudel-og.jpg`,
+      url: `${SITE}/img/santosh-poudel-og.jpg`,
+      contentUrl: `${SITE}/img/santosh-poudel-og.jpg`,
+      width: 1200,
+      height: 630,
+      name: "Santosh Poudel — AI & Full-Stack Developer Profile",
+      caption: "Santosh Poudel, full-stack and AI developer from Nepal",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
+    },
+    {
+      "@type": "ImageObject",
+      "@id": `${SITE}/img/santosh-poudel-og-image.jpg`,
+      url: `${SITE}/img/santosh-poudel-og-image.jpg`,
+      contentUrl: `${SITE}/img/santosh-poudel-og-image.jpg`,
+      width: 1200,
+      height: 630,
+      name: "Santosh Poudel — Portfolio Social Preview",
+      caption: "Santosh Poudel, full-stack, AI, and blockchain developer from Nepal",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
+    },
+    {
+      "@type": "ImageObject",
+      "@id": `${SITE}/blog/santosh-poudel-close-up.jpg`,
+      url: `${SITE}/blog/santosh-poudel-close-up.jpg`,
+      contentUrl: `${SITE}/blog/santosh-poudel-close-up.jpg`,
+      width: 3024,
+      height: 4032,
+      name: "Santosh Poudel — Close-Up Portrait",
+      caption: "Close-up portrait of Santosh Poudel, full-stack web and AI developer from Nepal",
+      creditText: "Santosh Poudel",
+      creator: { "@id": `${SITE}/#person` },
+      copyrightHolder: { "@id": `${SITE}/#person` },
     },
   ],
   alternateName: [
@@ -1338,7 +1401,11 @@ export const personLd = {
     "santoshpoudel",
     "सन्तोष पौडेल",
     "Santosh Paudel",
+    "Santosh Poudle",
+    "Santosh Poudell",
+    "Santosh Paudyal",
     "Santosh Poudel Nepal",
+    "Santosh Poudel Kathmandu",
     "santoshpoudelx",
     "Iamsantoshpoudel",
   ],
@@ -1430,6 +1497,19 @@ export const dexbotxAppLd = {
   description: "All-in-one open-source Discord bot built by Santosh Poudel with moderation, welcome flows, role automation, AI chat, creator notifications, and a web admin dashboard.",
   author: { "@id": `${SITE}/#person` },
   creator: { "@id": `${SITE}/#person` },
+};
+
+export const santoshImageGalleryLd = {
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "@id": `${SITE}/#image-gallery`,
+  name: "Santosh Poudel — Official Photo Gallery",
+  description: "Official photographs and portraits of Santosh Poudel, full-stack web developer, AI developer, founder of VerifiAI, and creator of DexBotX from Nepal.",
+  url: `${SITE}/#gallery`,
+  author: { "@id": `${SITE}/#person` },
+  creator: { "@id": `${SITE}/#person` },
+  about: { "@id": `${SITE}/#person` },
+  associatedMedia: personLd.image.map((img) => ({ "@id": img["@id"] })),
 };
 
 // Shared class strings

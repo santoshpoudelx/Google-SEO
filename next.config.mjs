@@ -48,6 +48,10 @@ const nextConfig = {
       { source: "/me", destination: "/about", statusCode: 301 },
       { source: "/santosh-poudel", destination: "/about", statusCode: 301 },
       { source: "/santoshpoudel", destination: "/about", statusCode: 301 },
+      { source: "/santosh-paudel", destination: "/about", statusCode: 301 },
+      { source: "/santoshpaudel", destination: "/about", statusCode: 301 },
+      { source: "/santosh-poudle", destination: "/about", statusCode: 301 },
+      { source: "/santosh-poudel-nepal", destination: "/about", statusCode: 301 },
       { source: "/verifiai", destination: "/projects/verifai", permanent: true },
       { source: "/verifyai", destination: "/projects/verifai", permanent: true },
       { source: "/dexbotx", destination: "/projects/dexbotx", permanent: true },
@@ -72,13 +76,49 @@ const nextConfig = {
         source: "/img/:path*",
         headers: [
           { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+          { key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" },
         ],
       },
       {
-        source: "/(about|projects|projects/.*|blog|blog/.*)",
+        source: "/blog/:path*.(jpg|jpeg|png|webp|avif|svg)",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+          { key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" },
+        ],
+      },
+      {
+        source: "/",
         headers: [
           { key: "X-Robots-Tag", value: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
+          { key: "Link", value: '<https://santosh2.com.np/llms.txt>; rel="describedby"; type="text/markdown"' },
         ],
+      },
+      {
+        source: "/(about|projects|projects/.*|blog|blog/.*|privacy-policy)",
+        headers: [
+          { key: "X-Robots-Tag", value: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
+          { key: "Link", value: '<https://santosh2.com.np/llms.txt>; rel="describedby"; type="text/markdown"' },
+        ],
+      },
+      {
+        source: "/blog/santosh-poudel.jpg",
+        headers: [{ key: "Link", value: '<https://santosh2.com.np/img/santosh-poudel.jpg>; rel="canonical"' }],
+      },
+      {
+        source: "/blog/santosh-poudel-natural-light.jpg",
+        headers: [{ key: "Link", value: '<https://santosh2.com.np/img/santosh-poudel-natural-light.jpg>; rel="canonical"' }],
+      },
+      {
+        source: "/blog/santosh-poudel-ai-developer-verifiai-founder.jpg",
+        headers: [{ key: "Link", value: '<https://santosh2.com.np/img/santosh-poudel-ai-developer-verifiai-founder.jpg>; rel="canonical"' }],
+      },
+      {
+        source: "/blog/santosh-poudel-close-up.png",
+        headers: [{ key: "Link", value: '<https://santosh2.com.np/img/santosh-poudel-close-up.png>; rel="canonical"' }],
+      },
+      {
+        source: "/blog/dexbotx-discord-automation.png",
+        headers: [{ key: "Link", value: '<https://santosh2.com.np/img/dexbotx-discord-automation.png>; rel="canonical"' }],
       },
       {
         source: "/(dashboard|offline|api|api/.*)",

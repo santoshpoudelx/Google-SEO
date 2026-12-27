@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
-import { CONTACT_EMAIL, featuredProjects, LINK, LINKS, personLd, posts, profileGallery, SITE, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
-import { serializeJsonLd } from "@/lib/seo";
+import { CONTACT_EMAIL, featuredProjects, LINK, LINKS, personLd, posts, profileGallery, santoshImageGalleryLd, SEO_KEYWORDS, SITE, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
+import { buildGraphJsonLd, serializeJsonLd } from "@/lib/seo";
 
 const pageTitle = "AI Developer and Web Developer in Nepal";
 const title = `${pageTitle} | Santosh Poudel`;
@@ -12,6 +12,7 @@ const description = "Santosh Poudel is a computer engineer, AI developer and web
 export const metadata: Metadata = {
   title: pageTitle,
   description,
+  keywords: SEO_KEYWORDS,
   alternates: { canonical: "/about" },
   openGraph: {
     type: "profile",
@@ -42,12 +43,13 @@ export default function AboutPage() {
     url: `${SITE}/about`,
     name: "Santosh Poudel's personal profile",
     mainEntity: { "@id": `${SITE}/#person` },
-    primaryImageOfPage: `${SITE}/img/santosh-poudel.jpg`,
+    primaryImageOfPage: { "@id": `${SITE}/img/santosh-poudel.jpg` },
     dateModified: SEO_CONTENT_LAST_MODIFIED,
   };
   const projectsLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
+    "@id": `${SITE}/about#projects`,
     name: "Projects by Santosh Poudel",
     itemListElement: featuredProjects.map((project, index) => ({
       "@type": "ListItem",
@@ -79,11 +81,12 @@ export default function AboutPage() {
 
   return (
     <PageShell wide title="Santosh Poudel" crumbs={[{ name: "About", path: "/about" }]}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd([personArticlesLd, profileLd, projectsLd]) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(buildGraphJsonLd([personArticlesLd, profileLd, projectsLd, santoshImageGalleryLd])) }} />
 
       <section className="grid items-center gap-8 sm:grid-cols-[minmax(190px,300px)_1fr]">
         <Image
           src="/img/santosh-poudel.jpg"
+          overrideSrc="/img/santosh-poudel.jpg"
           alt="Santosh Poudel, full-stack and AI developer from Nepal"
           title="Santosh Poudel, full-stack and AI developer from Nepal"
           width={600}
@@ -134,6 +137,7 @@ export default function AboutPage() {
                 <figure className="mx-auto w-full max-w-lg  p-3">
                   <Image
                     src={project.image}
+                    overrideSrc={project.image}
                     alt={project.alt}
                     title={project.title}
                     width={isDexBotx ? 1885 : 900}
@@ -189,15 +193,16 @@ export default function AboutPage() {
             <figure key={`${image.src}-${image.cap}`} className="mx-auto w-full overflow-hidden rounded-lg border border-line bg-white/2 sm:max-w-xs">
               <Image
                 src={image.src}
+                overrideSrc={image.src}
                 alt={image.alt}
                 title={image.cap}
                 width={600}
                 height={750}
                 sizes="(max-width: 639px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 7vw - 24px) / 3), 320px"
-                loading="lazy"
+                loading="eager"
                 className="aspect-[4/5] w-full object-cover"
               />
-
+              <figcaption className="sr-only">{image.cap}</figcaption>
             </figure>
           ))}
         </div>
@@ -219,6 +224,7 @@ export default function AboutPage() {
                 <Link href={`/blog/${post.slug}`} className={`block ${isDexBotx ? "aspect-[1885/1078]" : "aspect-[4/3]"} overflow-hidden rounded-lg`} aria-label={`Read ${post.title}`}>
                   <Image
                     src={post.image}
+                    overrideSrc={post.image}
                     alt={post.imageAlt}
                     title={post.title}
                     width={isDexBotx ? 1885 : 600}

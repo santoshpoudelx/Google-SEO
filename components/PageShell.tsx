@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { PAGE, SITE } from "@/lib/data";
+import { serializeJsonLd } from "@/lib/seo";
 
 type Crumb = { name: string; path: string };
 
@@ -15,15 +16,21 @@ export default function PageShell({
   children: ReactNode;
   wide?: boolean;
 }) {
+  const leafPath = crumbs[crumbs.length - 1]?.path ?? "";
   const ld = {
-    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${SITE}${leafPath}#breadcrumb`,
     itemListElement: [{ name: "Home", path: "/" }, ...crumbs].map((c, i) => ({
-      "@type": "ListItem", position: i + 1, name: c.name, item: `${SITE}${c.path}`,
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.name,
+      item: `${SITE}${c.path}`,
     })),
   };
   return (
     <main className={`${PAGE} ${wide ? "max-w-[1400px]" : "max-w-[900px]"}`}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(ld) }} />
       <nav aria-label="Breadcrumb" className="mb-6 text-[.92rem] text-mute">
         <a href="/" className="no-underline hover:text-hot">Home</a>
         {crumbs.map((c) => (

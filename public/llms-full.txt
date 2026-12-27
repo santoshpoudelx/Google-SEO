@@ -113,7 +113,7 @@ All articles: https://santosh2.com.np/blog
 ## Sources and crawler discovery
 
 - About and profile: https://santosh2.com.np/about
-- Projects: https://santosh2.com.np/#work
+- Projects: https://santosh2.com.np/projects
 - VerifiAI project details: https://santosh2.com.np/projects/verifai
 - DexBotX project details: https://santosh2.com.np/projects/dexbotx
 - XML sitemap: https://santosh2.com.np/sitemap.xml
