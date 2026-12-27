@@ -44,6 +44,7 @@ export default function Hero() {
         ) : (
           <Image
             src="/img/santosh-poudel.jpg"
+            overrideSrc="/img/santosh-poudel.jpg"
             alt="Santosh Poudel, full-stack and AI developer from Nepal"
             title="Santosh Poudel, full-stack and AI developer from Nepal"
             width={600}

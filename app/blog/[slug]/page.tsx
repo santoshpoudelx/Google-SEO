@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: { absolute: title },
     description,
-    keywords: post.topics,
+    keywords: Array.from(new Set(["Santosh Poudel", ...post.topics])),
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
       type: "article",
@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       publishedTime: post.date,
       ...(post.modified ? { modifiedTime: post.modified } : {}),
       authors: ["Santosh Poudel"],
+      tags: post.topics,
       url: `${SITE}/blog/${post.slug}`,
       images: [{ url: imageUrl, width: 1200, height: 630, alt: imageAlt }],
     },
@@ -49,8 +50,15 @@ export default async function Post({ params }: Params) {
   const post = posts.find((p) => p.slug === slug);
   if (!post) notFound();
 
+  const fullText = [
+    ...post.body,
+    ...(post.sections ?? []).flatMap((section) => [section.heading, ...section.paragraphs]),
+  ].join(" ");
+  const wordCount = fullText.trim().split(/\s+/).filter(Boolean).length;
+
   const ld = {
-    "@context": "https://schema.org", "@type": "BlogPosting",
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
     "@id": `${SITE}/blog/${post.slug}#article`,
     headline: post.title,
     description: fitMetaDescription(post.body[0]),
@@ -62,8 +70,17 @@ export default async function Post({ params }: Params) {
     publisher: {
       "@id": `${SITE}/#person`,
     },
-    mainEntityOfPage: `${SITE}/blog/${post.slug}`,
+    isPartOf: {
+      "@id": `${SITE}/blog#blog`,
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${SITE}/blog/${post.slug}`,
+    },
     image: [`${SITE}${post.image}`],
+    keywords: Array.from(new Set([...post.topics, "Santosh Poudel"])),
+    about: post.topics.map((topic) => ({ "@type": "Thing", name: topic })),
+    wordCount,
     inLanguage: "en",
   };
 

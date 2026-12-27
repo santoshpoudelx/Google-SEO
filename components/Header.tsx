@@ -113,8 +113,7 @@ export default function Header() {
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                   {icons[item.label]}
                 </svg>
-                <span aria-hidden="true" className="nav-link-label">{item.label}</span>
-                <span className="sr-only">{item.label}</span>
+                <span className="nav-link-label">{item.label}</span>
               </a>
             );
           })}
@@ -161,32 +160,34 @@ export default function Header() {
           </button>
         </div>
       </nav>
-      <nav id="mobile-navigation-menu" aria-label="Mobile navigation" className="mobile-menu-panel" hidden={!menuOpen}>
-        <div className="mobile-menu-links">
-          {nav.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              aria-current={active === item.label ? "location" : undefined}
-              onClick={() => setMenuOpen(false)}
-            >
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-                {icons[item.label]}
+      {menuOpen && (
+        <nav id="mobile-navigation-menu" aria-label="Mobile navigation" className="mobile-menu-panel">
+          <div className="mobile-menu-links">
+            {nav.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                aria-current={active === item.label ? "location" : undefined}
+                onClick={() => setMenuOpen(false)}
+              >
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                  {icons[item.label]}
+                </svg>
+                {item.label}
+              </a>
+            ))}
+          </div>
+          <div className="mobile-menu-actions">
+            <a href={LINKS.github} target="_blank" rel="me noopener noreferrer" onClick={() => setMenuOpen(false)}>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.94.1-.73.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.12-1.45 3.06-1.15 3.06-1.15.61 1.54.23 2.68.11 2.96.72.78 1.16 1.78 1.16 3 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.02.76 2.06v3.11c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" />
               </svg>
-              {item.label}
+              GitHub
             </a>
-          ))}
-        </div>
-        <div className="mobile-menu-actions">
-          <a href={LINKS.github} target="_blank" rel="me noopener noreferrer" onClick={() => setMenuOpen(false)}>
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.94.1-.73.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.12-1.45 3.06-1.15 3.06-1.15.61 1.54.23 2.68.11 2.96.72.78 1.16 1.78 1.16 3 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.02.76 2.06v3.11c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" />
-            </svg>
-            GitHub
-          </a>
-          <ThemeToggle />
-        </div>
-      </nav>
+            <ThemeToggle />
+          </div>
+        </nav>
+      )}
     </header>
   );
 }

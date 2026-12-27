@@ -6,8 +6,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: "/",
-        disallow: ["/api/"],
+        allow: ["/", "/img/", "/blog/", "/_next/image"],
+        disallow: ["/api/", "/dashboard", "/offline"],
         other: { "Content-Signal": "ai-train=yes, search=yes, ai-input=yes" },
       },
       {
@@ -25,8 +25,8 @@ export default function robots(): MetadataRoute.Robots {
           "CCBot",
           "Googlebot-Image",
         ],
-        allow: "/",
-        disallow: ["/api/"],
+        allow: ["/", "/img/", "/blog/", "/_next/image"],
+        disallow: ["/api/", "/dashboard", "/offline"],
         other: { "Content-Signal": "ai-train=yes, search=yes, ai-input=yes" },
       },
     ],

@@ -27,7 +27,7 @@ export default function Gallery() {
       {gallery.map((g) => (
         <figure
           key={g.src}
-          className="gal-fig rv-c clip-corner group relative aspect-[4/5] overflow-hidden bg-pan even:mt-[46px]"
+          className="gal-fig clip-corner group relative aspect-[4/5] overflow-hidden bg-pan even:mt-[46px]"
           onPointerMove={(e) => {
             const r = e.currentTarget.getBoundingClientRect();
             const im = e.currentTarget.querySelector("img");
@@ -38,9 +38,9 @@ export default function Gallery() {
             if (im) im.style.objectPosition = "";
           }}
         >
-          <Image src={g.src} alt={g.alt} title={g.cap} width={600} height={750}
+          <Image src={g.src} overrideSrc={g.src} alt={g.alt} title={g.cap} width={600} height={750}
             sizes="(max-width: 541px) calc(100vw - 36px), (max-width: 821px) calc((100vw - 54px) / 2), (max-width: 1400px) 30vw, 423px"
-            loading="lazy"
+            loading="eager"
             className="size-full scale-[1.04] object-cover transition-[filter,transform] duration-[800ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-[1.12]" />
           <figcaption className="sr-only">{g.cap}</figcaption>
         </figure>

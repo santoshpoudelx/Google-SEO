@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
-import { featuredProjects, LINK, personLd, posts, SITE, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
+import { featuredProjects, LINK, personLd, posts, SEO_KEYWORDS, SITE, SEO_CONTENT_LAST_MODIFIED } from "@/lib/data";
 import { buildGraphJsonLd, serializeJsonLd } from "@/lib/seo";
 
 const pageTitle = "AI Projects";
@@ -12,6 +12,7 @@ const description = "Explore Santosh Poudel's featured projects, including Verif
 export const metadata: Metadata = {
   title: pageTitle,
   description,
+  keywords: SEO_KEYWORDS,
   alternates: { canonical: "/projects" },
   openGraph: {
     type: "website",
@@ -106,6 +107,7 @@ export default function ProjectsPage() {
                 <Link href={`/blog/${post.slug}`} className={`block ${isDexBotx ? "aspect-[1885/1078]" : "aspect-[4/3]"} overflow-hidden rounded-lg`} aria-label={`Read ${post.title}`}>
                   <Image
                     src={post.image}
+                    overrideSrc={post.image}
                     alt={post.imageAlt}
                     title={post.title}
                     width={isDexBotx ? 1885 : 600}
